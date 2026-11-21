@@ -88,7 +88,7 @@ export function GradeComparison({ grades }: { grades: Grade[] }) {
           <table className="w-full border-collapse bg-white text-left text-[13.5px]">
             <caption className="sr-only">Makhana grades, indicative sizes and typical uses</caption>
             <thead>
-              <tr className="bg-forest-800 text-ivory-100">
+              <tr className="bg-ivory-100 text-charcoal-900 border-b border-beige-300">
                 <th scope="col" className="px-4 py-3 font-semibold uppercase tracking-wider text-[11px]">Grade</th>
                 <th scope="col" className="px-4 py-3 font-semibold uppercase tracking-wider text-[11px]">Approx. size</th>
                 <th scope="col" className="px-4 py-3 font-semibold uppercase tracking-wider text-[11px]">Typically used for</th>
@@ -97,7 +97,7 @@ export function GradeComparison({ grades }: { grades: Grade[] }) {
             <tbody>
               {grades.map((g, i) => (
                 <tr key={g.id} className={i % 2 ? "bg-ivory-100/60" : "bg-white"}>
-                  <th scope="row" className="px-4 py-3 font-serif text-[15px] font-semibold text-forest-900">
+                  <th scope="row" className="px-4 py-3 font-serif text-[15px] font-semibold text-charcoal-900">
                     {g.name}
                   </th>
                   <td className="px-4 py-3 text-ink-700">

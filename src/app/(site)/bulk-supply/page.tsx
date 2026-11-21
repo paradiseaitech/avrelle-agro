@@ -88,45 +88,49 @@ export default async function BulkSupplyPage() {
 
   return (
     <>
-      {/* Hero Section */}
-      <div className="relative overflow-hidden bg-forest-900 botanical-grid py-14 text-ivory-100 sm:py-20">
-        <div className="pointer-events-none absolute inset-4 border border-gold-500/20 sm:inset-6" aria-hidden="true" />
+      {/* Hero Section - Light & Elegant Theme */}
+      <div className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
         <div className="section-shell relative">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Trade &amp; B2B</li>
+              <li className="text-gold-700 font-medium">Trade &amp; B2B</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Bulk Supply</li>
+              <li className="font-medium text-charcoal-900">Bulk Supply</li>
             </ol>
           </nav>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-            <FileText className="h-3.5 w-3.5" />
+          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+            <FileText className="h-3.5 w-3.5 text-gold-600" />
             Official Wholesale Quotation Ref: {BULK_QUOTATION_DETAILS.quotationNo}
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-ivory-50 sm:text-[48px]">
-            Wholesale Makhana Supply Direct From Purnea, Bihar.
+          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
+            Supply at Scale
           </h1>
-          <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ivory-100/85">
-            AVRELLE AGRO PVT LTD supplies 8 verified commercial tiers in standard 8 kg White PP bags with 100μ moisture liners. Serving domestic distributors, FMCG brands, and institutional food processors.
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
+            Supplying 8 verified commercial tiers in standard 8 kg White PP bags with 100μ moisture liners from our 500 MT capacity facility in Purnea. Serving domestic distributors, FMCG brands, and global exporters.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#rate-card" className="btn-gold flex items-center gap-2">
+            <a href="#rate-card" className="btn-gold flex items-center gap-2 shadow-sm">
               <ArrowDown className="h-4 w-4" /> View 8-Tier Rate Card
             </a>
-            <a href="#rfq-form" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <a href="#rfq-form" className="btn-outline">
               Submit Request for Quotation (RFQ)
             </a>
             <a
               href="/Rate.jpeg"
               download="AVRELLE_AGRO_Bulk_Quotation.jpeg"
-              className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400 flex items-center gap-1.5"
+              className="btn-outline flex items-center gap-1.5"
             >
-              <Download className="h-4 w-4" /> Download Official Rate Sheet
+              <Download className="h-4 w-4 text-gold-600" /> Download Official Rate Sheet
             </a>
           </div>
         </div>

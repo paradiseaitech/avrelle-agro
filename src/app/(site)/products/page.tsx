@@ -139,48 +139,50 @@ const PRODUCT_CATEGORIES = [
 
 export default function ProductsPage() {
   return (
-    <div className="bg-ivory-50 text-forest-950">
-      {/* Header Banner */}
-      <section className="relative overflow-hidden bg-forest-950 py-16 sm:py-24 text-ivory-100 border-b border-gold-500/30">
-        <div className="pointer-events-none absolute hidden sm:block inset-6 border border-gold-500/20" aria-hidden="true" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_var(--tw-gradient-stops))] from-forest-800/40 via-forest-950/80 to-forest-950 pointer-events-none" />
+    <div className="bg-ivory-50 text-charcoal-900">
+      {/* Header Banner - Light, Elegant & Premium */}
+      <section className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 text-charcoal-900 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
 
         <div className="section-shell relative z-10">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Portfolio</li>
+              <li className="text-gold-700 font-medium">Portfolio</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Our Products</li>
+              <li className="font-medium text-charcoal-900">The Makhana Collection</li>
             </ol>
           </nav>
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-              <Package className="h-3.5 w-3.5 text-gold-400" />
+            <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+              <Package className="h-3.5 w-3.5 text-gold-600" />
               <span>Complete Portfolio · 4 Categories</span>
             </div>
             <GIBadge variant="compact" />
           </div>
 
-          <h1 className="mt-5 max-w-4xl font-serif text-[34px] sm:text-[48px] lg:text-[54px] font-bold leading-tight text-ivory-50">
-            Pure, Versatile, and Crafted to Perfection:<br />
-            <span className="text-gold-400 font-normal">Our Product Range.</span>
+          <h1 className="mt-5 max-w-4xl font-serif text-[34px] sm:text-[46px] lg:text-[52px] font-bold leading-tight text-charcoal-900">
+            The Makhana Collection
           </h1>
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
 
-          <p className="mt-6 max-w-3xl text-[15.5px] sm:text-[17px] leading-relaxed text-ivory-100/90 font-light">
-            Sourced from the finest <strong className="font-semibold text-gold-300">Guria seeds</strong> of the Kosi belt and processed under strict quality controls in Purnea, <strong className="font-semibold text-ivory-50">Avrelle Agro</strong> offers a complete portfolio of makhana tailored for retail consumers, bulk buyers, and global export markets.
+          <p className="mt-4 max-w-2xl text-[16px] sm:text-[17px] leading-relaxed text-muted-grey font-normal">
+            Sourced from the finest Guria seeds of Bihar&apos;s Kosi belt and processed under strict quality controls in Purnea across four signature presentations.
           </p>
 
-          <div className="mt-8 flex flex-col sm:flex-row gap-2.5 sm:gap-3 items-stretch sm:items-center">
-            <Link href="/shop" className="btn-gold flex items-center justify-center gap-2 text-[13px] text-center">
+          <div className="mt-8 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center">
+            <Link href="/shop" className="btn-gold flex items-center justify-center gap-2 text-[13px] text-center shadow-sm">
               <ShoppingBag className="h-4 w-4" /> <span>Shop Retail Packs</span>
             </Link>
-            <Link href="/bulk-supply" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400 text-[13px] text-center">
-              <Building2 className="h-4 w-4" /> <span>B2B Wholesale Inquiries</span>
+            <Link href="/bulk-supply" className="btn-outline flex items-center justify-center gap-2 text-[13px] text-center">
+              <Building2 className="h-4 w-4 text-gold-600" /> <span>B2B Wholesale Inquiries</span>
             </Link>
-            <Link href="/grades" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400 text-[13px] text-center">
+            <Link href="/grades" className="btn-outline flex items-center justify-center gap-2 text-[13px] text-center">
               <span>Grade Standards (Suta Scale)</span>
             </Link>
           </div>
@@ -446,21 +448,22 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* Corporate Summary Strip */}
-      <section className="bg-forest-900 py-16 text-ivory-100">
+      {/* Corporate Summary Strip - Light Theme */}
+      <section className="bg-ivory-100 py-16 text-charcoal-900 border-t border-beige-200">
         <div className="section-shell text-center max-w-2xl mx-auto">
-          <p className="text-eyebrow !text-gold-400">Institutional Procurement</p>
-          <h2 className="mt-3 font-serif text-[28px] sm:text-[36px] font-bold text-ivory-50">
+          <p className="text-eyebrow">Institutional Procurement</p>
+          <h2 className="mt-3 font-serif text-[28px] sm:text-[36px] font-bold text-charcoal-900">
             Wholesale, Export &amp; Custom Sourcing
           </h2>
-          <p className="mt-3 text-[14.5px] text-ivory-200/80 leading-relaxed font-light">
-            Contact our Purnia corporate desk for ex-factory commodity rates, 8kg moisture-barrier packaging, or export freight dispatch.
+          <span className="ornament-line mt-3 block mx-auto" aria-hidden="true" />
+          <p className="mt-4 text-[14.5px] text-muted-grey leading-relaxed">
+            Contact our Purnea corporate desk for ex-factory commodity rates, 8kg moisture-barrier packaging, or export freight dispatch.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 items-stretch sm:items-center">
-            <Link href="/bulk-supply" className="btn-gold text-[13px] text-center">
+            <Link href="/bulk-supply" className="btn-gold text-[13px] text-center shadow-sm">
               Submit Wholesale Bulk RFQ
             </Link>
-            <Link href="/exports" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400 text-[13px] text-center">
+            <Link href="/exports" className="btn-outline text-[13px] text-center">
               International Export Desk
             </Link>
           </div>

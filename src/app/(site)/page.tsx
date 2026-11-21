@@ -7,7 +7,10 @@ import { FarmToMarket } from "@/components/home/farm-to-market";
 import { OurOriginSection } from "@/components/home/our-origin";
 import { QualityAssuranceSection } from "@/components/home/quality-assurance-section";
 import { GIRecognitionSection } from "@/components/home/gi-recognition-section";
+import { FarmerNetworkSection } from "@/components/home/farmer-network-section";
+import { BulkExportSection } from "@/components/home/bulk-export-section";
 import { PackSizeShowcase } from "@/components/home/pack-size-showcase";
+import { FinalCTASection } from "@/components/home/final-cta-section";
 import { ContactStrip } from "@/components/home/contact-strip";
 
 export const metadata: Metadata = {
@@ -55,8 +58,17 @@ export default async function HomePage() {
       {/* Section 6: GI Recognition (Official GI-696 Logo & Statement) */}
       <GIRecognitionSection gi={settings.giRecognition} />
 
+      {/* Section 7: Farmer Network (Growing Together) */}
+      <FarmerNetworkSection />
+
+      {/* Section 8: Bulk Supply & Exports (From Bihar to the World) */}
+      <BulkExportSection />
+
       {/* Retail Packs Direct Purchase (100g to 1kg with COD & Instant Cart) */}
       <PackSizeShowcase products={featured} />
+
+      {/* Section 9: Final CTA */}
+      <FinalCTASection />
 
       {/* Direct Contact & Support Strip */}
       <ContactStrip business={settings.business} />

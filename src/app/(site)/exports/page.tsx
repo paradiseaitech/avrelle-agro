@@ -107,40 +107,44 @@ export default async function ExportsPage() {
 
   return (
     <>
-      {/* Hero */}
-      <div className="relative overflow-hidden bg-forest-900 botanical-grid py-14 text-ivory-100 sm:py-20">
-        <div className="pointer-events-none absolute inset-4 border border-gold-500/20 sm:inset-6" aria-hidden="true" />
+      {/* Hero - Light & Elegant Theme */}
+      <div className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
         <div className="section-shell relative">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Trade &amp; B2B</li>
+              <li className="text-gold-700 font-medium">Trade &amp; B2B</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Exports</li>
+              <li className="font-medium text-charcoal-900">Exports</li>
             </ol>
           </nav>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-            <Globe className="h-3.5 w-3.5" />
+          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+            <Globe className="h-3.5 w-3.5 text-gold-600" />
             Global Trade &amp; Ocean Freight Desk
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-ivory-50 sm:text-[48px]">
-            Bringing Authentic Mithila Makhana to Global Food Markets.
+          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
+            From Bihar to the World
           </h1>
-          <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ivory-100/85">
-            AVRELLE AGRO PVT LTD supplies international food brands, distributors, and ingredient manufacturers with export-grade Indian phool makhana, full container logistics (FCL/LCL), and complete customs documentation.
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
+            Supplying international food brands, distributors, and ingredient manufacturers with export-grade Indian phool makhana, full container logistics (FCL/LCL), and complete customs documentation across USA, EU, UAE, and Australia.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#export-rfq" className="btn-gold flex items-center gap-2">
+            <a href="#export-rfq" className="btn-gold flex items-center gap-2 shadow-sm">
               Submit International RFQ <ArrowRight className="h-4 w-4" />
             </a>
-            <a href="#logistics-specs" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <a href="#logistics-specs" className="btn-outline">
               Freight &amp; Container Specs
             </a>
-            <Link href="/certifications" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/certifications" className="btn-outline">
               Export Compliance &amp; IEC
             </Link>
           </div>
@@ -339,28 +343,29 @@ export default async function ExportsPage() {
         </div>
       </section>
 
-      {/* Global Contact Bar */}
-      <section className="bg-forest-900 botanical-grid text-ivory-100 py-16">
+      {/* Global Contact Bar - Light & Premium Theme */}
+      <section className="bg-ivory-100 text-charcoal-900 py-16 border-t border-beige-200">
         <div className="section-shell flex flex-col items-center text-center">
-          <p className="text-eyebrow !text-gold-400">Direct International Desk</p>
-          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-ivory-50 sm:text-[38px]">
+          <p className="text-eyebrow">Direct International Desk</p>
+          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-charcoal-900 sm:text-[38px] font-bold">
             Speak Directly with Our Trade Officers
           </h2>
-          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ivory-100/80">
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted-grey">
             For urgent vessel bookings, Letter of Credit (LC) negotiations, or private-label export consultations, contact our executive office.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4 text-[13.5px]">
-            <a href={`tel:${settings.business.phone.replace(/\s/g, "")}`} className="btn-gold flex items-center gap-2">
+            <a href={`tel:${settings.business.phone.replace(/\s/g, "")}`} className="btn-gold flex items-center gap-2 shadow-sm">
               <PhoneCall className="h-4 w-4" /> Call: {settings.business.phone}
             </a>
-            <a href={`mailto:${settings.business.email}`} className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400 flex items-center gap-2">
-              <Mail className="h-4 w-4" /> Email: {settings.business.email}
+            <a href={`mailto:${settings.business.email}`} className="btn-outline flex items-center gap-2">
+              <Mail className="h-4 w-4 text-gold-600" /> Email: {settings.business.email}
             </a>
             <a
               href={`https://wa.me/${wa}?text=${encodeURIComponent("Hello AVRELLE AGRO, I am an international buyer enquiring about export makhana consignments.")}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400"
+              className="btn-outline"
             >
               WhatsApp International Desk
             </a>

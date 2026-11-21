@@ -53,30 +53,28 @@ export function MithilaMakhanaGISection() {
         {/* Regional Bihar & Mithila Geographic Map & District Explorer */}
         <div className="mt-10 sm:mt-14 rounded-2xl border border-beige-300 bg-white p-4 sm:p-8 lg:p-10 shadow-sm">
           <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1.1fr_0.9fr] items-center">
-            {/* Interactive SVG Regional Map Graphic */}
-            <div className="relative rounded-xl border border-gold-500/20 bg-gradient-to-br from-forest-950 via-forest-900 to-forest-950 p-3.5 sm:p-6 text-ivory-100 overflow-hidden shadow-inner">
-              <div className="absolute inset-0 botanical-grid opacity-20 pointer-events-none" />
-              
-              <div className="relative flex items-center justify-between border-b border-gold-500/20 pb-3 mb-4">
+            {/* Interactive Regional Map Graphic - Light & Elegant */}
+            <div className="relative rounded-xl border border-beige-300 bg-gradient-to-br from-ivory-100 via-white to-ivory-100 p-3.5 sm:p-6 text-charcoal-900 overflow-hidden shadow-sm">
+              <div className="relative flex items-center justify-between border-b border-beige-200 pb-3 mb-4">
                 <div className="flex items-center gap-2">
-                  <Compass className="h-4 w-4 text-gold-400" />
-                  <span className="font-serif text-[14px] sm:text-[15px] font-bold text-ivory-50 tracking-wider">
+                  <Compass className="h-4 w-4 text-gold-600" />
+                  <span className="font-serif text-[14px] sm:text-[15px] font-bold text-charcoal-900 tracking-wider">
                     North Bihar Makhana Wetland Basin
                   </span>
                 </div>
-                <span className="text-[10px] sm:text-[10.5px] uppercase tracking-widest text-gold-400 font-mono">
+                <span className="text-[10px] sm:text-[10.5px] uppercase tracking-widest text-gold-700 font-mono font-bold">
                   GI Geographic Origin
                 </span>
               </div>
 
               {/* Styled Vector Canvas representing Bihar's North Wetland Corridor */}
-              <div className="relative w-full aspect-[16/10] min-h-[220px] bg-forest-900/60 rounded-lg border border-gold-500/15 p-3 sm:p-4 flex flex-col justify-between overflow-hidden">
+              <div className="relative w-full aspect-[16/10] min-h-[220px] bg-ivory-50 rounded-lg border border-beige-200 p-3 sm:p-4 flex flex-col justify-between overflow-hidden">
                 {/* River paths (decorative Ganga & Kosi river flows) */}
-                <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-25" viewBox="0 0 400 250">
-                  <path d="M 0,180 Q 150,160 250,190 T 400,210" fill="none" stroke="#C5A059" strokeWidth="3" strokeDasharray="4 2" />
-                  <path d="M 230,0 Q 220,100 250,190" fill="none" stroke="#C5A059" strokeWidth="2" strokeDasharray="3 3" />
-                  <text x="310" y="225" fill="#C5A059" fontSize="9" fontFamily="serif" letterSpacing="1">Ganga Basin</text>
-                  <text x="240" y="70" fill="#C5A059" fontSize="9" fontFamily="serif" letterSpacing="1">Kosi Basin</text>
+                <svg className="absolute inset-0 w-full h-full pointer-events-none opacity-40" viewBox="0 0 400 250">
+                  <path d="M 0,180 Q 150,160 250,190 T 400,210" fill="none" stroke="#C5A46D" strokeWidth="2.5" strokeDasharray="4 2" />
+                  <path d="M 230,0 Q 220,100 250,190" fill="none" stroke="#C5A46D" strokeWidth="2" strokeDasharray="3 3" />
+                  <text x="310" y="225" fill="#737873" fontSize="9" fontFamily="serif" letterSpacing="1">Ganga Basin</text>
+                  <text x="240" y="70" fill="#737873" fontSize="9" fontFamily="serif" letterSpacing="1">Kosi Basin</text>
                 </svg>
 
                 {/* District Hotspot Nodes */}
@@ -96,15 +94,15 @@ export function MithilaMakhanaGISection() {
                       >
                         <span className={`flex h-7 w-7 items-center justify-center rounded-full border-2 transition-all ${
                           isSelected
-                            ? "border-gold-300 bg-gold-500 text-forest-950 shadow-lg shadow-gold-500/40"
-                            : "border-gold-400/60 bg-forest-950/90 text-gold-300 hover:border-gold-300 hover:bg-forest-900"
+                            ? "border-gold-500 bg-gold-500 text-white shadow-md shadow-gold-500/30"
+                            : "border-beige-300 bg-white text-gold-700 hover:border-gold-500 hover:shadow-xs"
                         }`}>
                           <MapPin className="h-3.5 w-3.5" />
                         </span>
-                        <span className={`mt-1 text-[11px] font-serif font-bold whitespace-nowrap px-2 py-0.5 rounded backdrop-blur-sm transition-colors ${
+                        <span className={`mt-1 text-[11px] font-serif font-bold whitespace-nowrap px-2 py-0.5 rounded transition-colors ${
                           isSelected 
-                            ? "bg-gold-500 text-forest-950 shadow-sm" 
-                            : "bg-forest-950/80 text-ivory-100 group-hover:text-gold-300 border border-gold-500/20"
+                            ? "bg-gold-500 text-white shadow-sm" 
+                            : "bg-white text-charcoal-900 group-hover:text-gold-700 border border-beige-300 shadow-xs"
                         }`}>
                           {d.name.split(" ")[0]}
                         </span>
@@ -113,9 +111,9 @@ export function MithilaMakhanaGISection() {
                   })}
                 </div>
 
-                <div className="relative z-10 flex items-center justify-between text-[11px] text-ivory-100/70 border-t border-gold-500/15 pt-2">
+                <div className="relative z-10 flex items-center justify-between text-[11px] text-muted-grey border-t border-beige-200 pt-2">
                   <span>Interactive Map · Click district to view agro-ecological role</span>
-                  <span className="text-gold-400 font-semibold">Origin Sourcing Belt</span>
+                  <span className="text-gold-700 font-semibold">Origin Sourcing Belt</span>
                 </div>
               </div>
             </div>
@@ -126,37 +124,37 @@ export function MithilaMakhanaGISection() {
                 <span className="text-[11px] font-bold uppercase tracking-wider text-gold-800 bg-gold-100 px-2.5 py-1 rounded inline-block">
                   Selected Procurement Hub
                 </span>
-                <h3 className="mt-3 font-serif text-[22px] sm:text-[24px] font-bold text-forest-900">
+                <h3 className="mt-3 font-serif text-[22px] sm:text-[24px] font-bold text-charcoal-900">
                   {selectedDistrict.name}
                 </h3>
-                <p className="mt-1 font-serif text-[13.5px] sm:text-[14px] text-gold-900 font-semibold italic">
+                <p className="mt-1 font-serif text-[13.5px] sm:text-[14px] text-gold-800 font-semibold italic">
                   {selectedDistrict.role}
                 </p>
-                <p className="mt-2.5 sm:mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink-700">
+                <p className="mt-2.5 sm:mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-muted-grey">
                   {selectedDistrict.description}
                 </p>
 
-                <div className="mt-4 sm:mt-5 pt-3 sm:pt-4 border-t border-beige-200/80 flex flex-col xs:flex-row xs:items-center justify-between gap-2 text-[12px] text-ink-500">
+                <div className="mt-4 sm:mt-5 pt-3 sm:pt-4 border-t border-beige-200/80 flex flex-col xs:flex-row xs:items-center justify-between gap-2 text-[12px] text-muted-grey">
                   <span>Procurement Type: <strong>Freshwater Wetland Aggregation</strong></span>
-                  <Link href="/farmer-network" className="text-forest-800 hover:text-gold-700 font-semibold flex items-center gap-1">
+                  <Link href="/farmer-network" className="text-gold-700 hover:text-gold-800 font-semibold flex items-center gap-1">
                     Farmer Network →
                   </Link>
                 </div>
               </div>
 
               {/* Terroir Quality Highlights */}
-              <div className="rounded-xl border border-beige-200 bg-white p-4 sm:p-5 space-y-2 text-[13px] text-ink-700">
-                <h4 className="font-serif text-[15px] font-bold text-forest-900">
+              <div className="rounded-xl border border-beige-200 bg-white p-4 sm:p-5 space-y-2 text-[13px] text-muted-grey">
+                <h4 className="font-serif text-[15px] font-bold text-charcoal-900">
                   Terroir-Driven Nut Characteristics:
                 </h4>
                 <ul className="space-y-1.5">
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-forest-700 shrink-0 mt-0.5" />
-                    <span><strong>Natural Sponginess:</strong> Retains high moisture-resilience upon light clay-oven roasting.</span>
+                    <CheckCircle2 className="h-4 w-4 text-gold-600 shrink-0 mt-0.5" />
+                    <span><strong className="text-charcoal-900">Natural Sponginess:</strong> Retains high moisture-resilience upon light clay-oven roasting.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-forest-700 shrink-0 mt-0.5" />
-                    <span><strong>Mineral Concentration:</strong> Naturally enriched in calcium, magnesium, and plant-based protein from riverine silt.</span>
+                    <CheckCircle2 className="h-4 w-4 text-gold-600 shrink-0 mt-0.5" />
+                    <span><strong className="text-charcoal-900">Mineral Concentration:</strong> Naturally enriched in calcium, magnesium, and plant-based protein from riverine silt.</span>
                   </li>
                 </ul>
               </div>

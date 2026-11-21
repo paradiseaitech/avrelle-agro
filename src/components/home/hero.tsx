@@ -92,7 +92,7 @@ export function HomeHero({ hero }: { hero?: HeroSettings }) {
               {/* Image Frame */}
               <div className="group relative overflow-hidden rounded-xl bg-ivory-100 aspect-[16/10]">
                 <img
-                  src="/brand/makhana_hero.jpeg"
+                  src="/brand/makhana_hero_new.png"
                   alt="Harvesting, roasting, and sorting authentic Mithila makhana"
                   width={1280}
                   height={800}

@@ -57,7 +57,7 @@ export function BulkRateCard({
         <div className="mt-6 overflow-x-auto">
           <table className="w-full min-w-[540px] border-collapse text-left">
             <thead>
-              <tr className="border-b-2 border-gold-500/40 bg-forest-900 text-[12px] font-semibold uppercase tracking-wider text-ivory-100">
+              <tr className="border-b border-beige-300 bg-ivory-100 text-[12px] font-bold uppercase tracking-wider text-charcoal-900">
                 <th className="py-3 px-3.5 text-center w-14">S.No.</th>
                 <th className="py-3 px-4">Item / Product Description</th>
                 <th className="py-3 px-4 text-right">Wholesale Rate (INR)</th>

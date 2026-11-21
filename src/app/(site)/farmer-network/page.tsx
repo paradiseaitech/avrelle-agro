@@ -69,37 +69,41 @@ const PROCUREMENT_CORRIDORS = [
 export default function FarmerNetworkPage() {
   return (
     <>
-      {/* Hero */}
-      <div className="relative overflow-hidden bg-forest-900 botanical-grid py-14 text-ivory-100 sm:py-20">
-        <div className="pointer-events-none absolute inset-4 border border-gold-500/20 sm:inset-6" aria-hidden="true" />
+      {/* Hero - Light & Elegant Theme */}
+      <div className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
         <div className="section-shell relative">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Company</li>
+              <li className="text-gold-700 font-medium">Company</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Farmer Network</li>
+              <li className="font-medium text-charcoal-900">Farmer Network</li>
             </ol>
           </nav>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-            <Users className="h-3.5 w-3.5" />
+          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+            <Users className="h-3.5 w-3.5 text-gold-600" />
             Grower Partnerships · Ethical Sourcing · Wetland Stewardship
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-ivory-50 sm:text-[48px]">
-            Empowering the Keepers of Mithila&apos;s Wetland Agriculture.
+          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
+            Growing Together
           </h1>
-          <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ivory-100/85">
-            Behind every snow-white nut of AVRELLE AGRO makhana lies the generational skill of Bihar&apos;s wetland harvesters. We build dependable, respectful agricultural partnerships that foster fair returns and long-term crop sustainability.
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
+            Working directly with 11,000+ farmers and 7 Farmer Producer Companies across Bihar to bring authentic, sustainably cultivated makhana from its place of origin.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#sourcing-practices" className="btn-gold">
+            <a href="#sourcing-practices" className="btn-gold shadow-sm">
               Our Procurement Principles
             </a>
-            <Link href="/origin" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/origin" className="btn-outline">
               The Mithila Origin Story
             </Link>
           </div>
@@ -127,16 +131,16 @@ export default function FarmerNetworkPage() {
               </p>
             </div>
 
-            {/* Sourcing Policy Disclaimer Callout */}
+            {/* Sourcing Transparency Callout */}
             <div className="mt-8 rounded-xl border border-gold-500/30 bg-gold-50/60 p-5">
               <div className="flex items-start gap-3">
                 <FileText className="h-5 w-5 text-gold-700 shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-serif text-[15px] font-bold text-forest-900">
-                    Sourcing Transparency &amp; Data Integrity Policy
+                  <h4 className="font-serif text-[15px] font-bold text-charcoal-900">
+                    Sourcing Transparency &amp; Grassroots Impact
                   </h4>
-                  <p className="mt-1 text-[13px] text-ink-600 leading-relaxed">
-                    <em>[AVRELLE AGRO PVT LTD procures primary seed stock through verified local aggregator networks and regional grower groups. Precise registered farmer numbers, cooperative contract totals, and formal FPO tie-ups will be published upon conclusion of our ongoing grower registration registry.]</em>
+                  <p className="mt-1 text-[13px] text-muted-grey leading-relaxed">
+                    AVRELLE AGRO works with 11,000+ farmers across 3 primary clusters in Bihar (Darbhanga, Madhubani, and Purnea) through 7 Farmer Producer Companies, with over 70% women employed in decentralized grading and collection centers.
                   </p>
                 </div>
               </div>
@@ -146,7 +150,7 @@ export default function FarmerNetworkPage() {
           <div className="space-y-4">
             <div className="overflow-hidden rounded-2xl border border-beige-300 bg-white p-2 shadow-luxe-md">
               <img
-                src="/brand/makhana_hero.jpeg"
+                src="/brand/makhana_hero_new.png"
                 alt="Wetland makhana cultivation, pond harvesting, and clay roasting"
                 width={700}
                 height={450}
@@ -228,21 +232,22 @@ export default function FarmerNetworkPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-forest-900 botanical-grid text-ivory-100 py-16">
+      {/* CTA - Light & Premium Theme */}
+      <section className="bg-ivory-100 text-charcoal-900 py-16 border-t border-beige-200">
         <div className="section-shell flex flex-col items-center text-center">
-          <p className="text-eyebrow !text-gold-400">Join Our Grower Network</p>
-          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-ivory-50 sm:text-[38px]">
+          <p className="text-eyebrow">Join Our Grower Network</p>
+          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-charcoal-900 sm:text-[38px] font-bold">
             Are You a Regional Producer or Farming Group?
           </h2>
-          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ivory-100/80">
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted-grey">
             AVRELLE AGRO welcomes Farmer Producer Organizations (FPOs), village aggregators, and pond cultivating groups to connect with our Purnia procurement desk.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/contact" className="btn-gold">
+            <Link href="/contact" className="btn-gold shadow-sm">
               Contact Procurement Desk
             </Link>
-            <Link href="/manufacturing" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/manufacturing" className="btn-outline">
               View Processing Facilities
             </Link>
           </div>

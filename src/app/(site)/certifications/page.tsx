@@ -109,37 +109,41 @@ const CERTIFICATIONS = [
 export default function CertificationsPage() {
   return (
     <>
-      {/* Hero */}
-      <div className="relative overflow-hidden bg-forest-900 botanical-grid py-14 text-ivory-100 sm:py-20">
-        <div className="pointer-events-none absolute inset-4 border border-gold-500/20 sm:inset-6" aria-hidden="true" />
+      {/* Hero - Light & Elegant Theme */}
+      <div className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
         <div className="section-shell relative">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Processing &amp; Quality</li>
+              <li className="text-gold-700 font-medium">Processing &amp; Quality</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Certifications</li>
+              <li className="font-medium text-charcoal-900">Certifications</li>
             </ol>
           </nav>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-            <ShieldCheck className="h-3.5 w-3.5" />
+          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+            <ShieldCheck className="h-3.5 w-3.5 text-gold-600" />
             Statutory Licences &amp; Regulatory Compliance
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-ivory-50 sm:text-[48px]">
-            Institutional Transparency, Licences &amp; Compliance.
+          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
+            Certifications &amp; Approvals
           </h1>
-          <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ivory-100/85">
-            AVRELLE AGRO PVT LTD adheres strictly to Indian and international food processing, commercial tax, and export mandates. Review our corporate registrations and statutory benchmarks below.
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
+            Adhering strictly to Indian and international food safety, commercial, and export mandates: FSSAI, ISO 22000, HACCP, APEDA, and Mithila Makhana GI-696 Authorized User.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/quality-assurance" className="btn-gold">
+            <Link href="/quality-assurance" className="btn-gold shadow-sm">
               Quality Assurance Protocols
             </Link>
-            <Link href="/exports" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/exports" className="btn-outline">
               International Export Clearance
             </Link>
           </div>
@@ -226,21 +230,22 @@ export default function CertificationsPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-forest-900 botanical-grid text-ivory-100 py-16">
+      {/* CTA - Light & Premium Theme */}
+      <section className="bg-ivory-100 text-charcoal-900 py-16 border-t border-beige-200">
         <div className="section-shell flex flex-col items-center text-center">
-          <p className="text-eyebrow !text-gold-400">Institutional Onboarding</p>
-          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-ivory-50 sm:text-[38px]">
+          <p className="text-eyebrow">Institutional Onboarding</p>
+          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-charcoal-900 sm:text-[38px] font-bold">
             Require Vendor Due-Diligence Documents?
           </h2>
-          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ivory-100/80">
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted-grey">
             Our corporate affairs desk provides complete vendor documentation kits, GST compliance certificates, bank details, and formal quotations.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/bulk-supply" className="btn-gold">
+            <Link href="/bulk-supply" className="btn-gold shadow-sm">
               Request Vendor Packet &amp; RFQ
             </Link>
-            <Link href="/contact" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/contact" className="btn-outline">
               Contact Compliance Desk
             </Link>
           </div>

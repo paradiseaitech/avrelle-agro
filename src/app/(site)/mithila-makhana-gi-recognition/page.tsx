@@ -65,7 +65,7 @@ export default async function GIRecognitionPage() {
           </div>
 
           <h1 className="mt-5 font-serif text-[32px] sm:text-[44px] md:text-[52px] font-bold tracking-tight text-charcoal-900 leading-[1.15]">
-            Celebrating the Heritage of Mithila Makhana
+            A Heritage Worth Celebrating
           </h1>
 
           {/* Exact statement requested by client */}

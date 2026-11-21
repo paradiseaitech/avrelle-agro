@@ -131,37 +131,41 @@ const INFRASTRUCTURE_PILLARS = [
 export default function ManufacturingPage() {
   return (
     <>
-      {/* Hero */}
-      <div className="relative overflow-hidden bg-forest-900 botanical-grid py-14 text-ivory-100 sm:py-20">
-        <div className="pointer-events-none absolute inset-4 border border-gold-500/20 sm:inset-6" aria-hidden="true" />
+      {/* Hero - Light & Elegant Theme */}
+      <div className="relative overflow-hidden bg-ivory-50 py-14 sm:py-20 border-b border-beige-200">
+        <div
+          className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-80 w-[600px] rounded-full bg-gold-200/40 blur-3xl"
+          aria-hidden="true"
+        />
         <div className="section-shell relative">
-          <nav aria-label="Breadcrumb" className="text-[12px] text-ivory-100/70">
+          <nav aria-label="Breadcrumb" className="text-[12px] text-muted-grey">
             <ol className="flex flex-wrap items-center gap-1.5">
-              <li><Link href="/" className="hover:text-gold-300">Home</Link></li>
+              <li><Link href="/" className="hover:text-gold-700">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li className="text-gold-300 font-medium">Processing &amp; Quality</li>
+              <li className="text-gold-700 font-medium">Processing &amp; Quality</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-ivory-100">Manufacturing</li>
+              <li className="font-medium text-charcoal-900">Manufacturing</li>
             </ol>
           </nav>
 
-          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-300">
-            <Factory className="h-3.5 w-3.5" />
+          <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
+            <Factory className="h-3.5 w-3.5 text-gold-600" />
             Agro-Industrial Processing Facility · Purnia, Bihar
           </div>
 
-          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-ivory-50 sm:text-[48px]">
-            Engineered for Purity, Precision Grading &amp; Global Standards.
+          <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
+            Crafted with Care
           </h1>
-          <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ivory-100/85">
-            AVRELLE AGRO operates a dedicated makhana processing facility in Purnia, Bihar, converting raw wetland harvests into calibrated, moisture-controlled, and hygienically packed consignments.
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
+            Operating a modern 5-acre makhana processing facility in Purnia, Bihar with 500 MT storage and 10 MT/day processing capacity, converting raw wetland harvests into calibrated, moisture-controlled consignments.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#process-journey" className="btn-gold">
+            <a href="#process-journey" className="btn-gold shadow-sm">
               View 10-Stage Process Journey
             </a>
-            <Link href="/quality-assurance" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/quality-assurance" className="btn-outline">
               Food Safety &amp; Quality Protocols
             </Link>
           </div>
@@ -205,7 +209,7 @@ export default function ManufacturingPage() {
           <div className="space-y-4">
             <div className="overflow-hidden rounded-2xl border border-beige-300 bg-white p-2 shadow-luxe-md">
               <img
-                src="/brand/makhana_hero.jpeg"
+                src="/brand/makhana_hero_new.png"
                 alt="Factory processing and packaging operations in Purnia"
                 width={700}
                 height={450}
@@ -307,24 +311,25 @@ export default function ManufacturingPage() {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-forest-900 botanical-grid text-ivory-100 py-16">
+      {/* CTA - Light & Premium Theme */}
+      <section className="bg-ivory-100 text-charcoal-900 py-16 border-t border-beige-200">
         <div className="section-shell flex flex-col items-center text-center">
-          <p className="text-eyebrow !text-gold-400">Institutional Supply</p>
-          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-ivory-50 sm:text-[38px]">
+          <p className="text-eyebrow">Institutional Supply</p>
+          <h2 className="mt-3 max-w-2xl font-serif text-[28px] text-charcoal-900 sm:text-[38px] font-bold">
             Schedule a Commercial Consultation or Audit
           </h2>
-          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ivory-100/80">
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted-grey">
             We welcome corporate procurement heads, food manufacturing technical teams, and export aggregators to inspect our facility specifications.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Link href="/bulk-supply" className="btn-gold">
+            <Link href="/bulk-supply" className="btn-gold shadow-sm">
               Submit Bulk Supply RFQ
             </Link>
-            <Link href="/quality-assurance" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/quality-assurance" className="btn-outline">
               Review Food Safety Protocols
             </Link>
-            <Link href="/contact" className="btn-outline-gold !border-ivory-100/30 !text-ivory-100 hover:!border-gold-400">
+            <Link href="/contact" className="btn-outline">
               Contact Factory Office
             </Link>
           </div>

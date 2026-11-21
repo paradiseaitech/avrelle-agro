@@ -106,20 +106,14 @@ export default function OriginPage() {
             <GIBadge variant="compact" />
           </div>
 
-          <h1 className="mt-5 max-w-4xl font-serif text-[34px] sm:text-[48px] lg:text-[54px] font-bold leading-tight text-charcoal-900">
-            Rooted in the Kosi Belt.<br />
-            <span className="text-gold-600 font-serif italic font-normal">Connected to the World.</span>
+          <h1 className="mt-5 max-w-4xl font-serif text-[34px] sm:text-[46px] lg:text-[52px] font-bold leading-tight text-charcoal-900">
+            Rooted in Mithila
           </h1>
+          <span className="ornament-line mt-3 block" aria-hidden="true" />
 
-          <div className="mt-6 max-w-3xl space-y-4 text-[15.5px] sm:text-[17px] leading-relaxed text-muted-grey">
+          <div className="mt-5 max-w-3xl space-y-3 text-[16px] sm:text-[17px] leading-relaxed text-muted-grey">
             <p>
-              The story of <strong className="font-semibold text-charcoal-900">Avrelle Agro Products Private Limited</strong> begins in <strong className="font-semibold text-charcoal-900">Purnea, Bihar</strong>—the vibrant epicenter of the Kosi region, where fertile alluvial plains and abundant waterways sustain the world&apos;s finest makhana (fox nut) cultivation. Producing the vast majority of the world&apos;s makhana, this region is steeped in centuries-old harvesting traditions passed down by skilled local farming communities.
-            </p>
-            <p>
-              Founded right at the source, Avrelle Agro bridges the gap between traditional wetland farming and modern global standards. We directly source premium raw makhana seeds—locally known as <strong className="font-semibold text-gold-700">Guria</strong>—from the prime growing belts of <strong className="font-semibold text-charcoal-900">Kishanganj, Purnea, and Saharsa</strong>. To ensure fair trade, complete traceability, and rural empowerment, we work hand-in-hand with <strong className="font-semibold text-charcoal-900">Farmer Producer Companies (FPCs) across seven districts of Bihar</strong>.
-            </p>
-            <p>
-              By combining grassroots farmer partnerships with hygienic, precision processing in Purnea, every batch we deliver reflects the purity of Bihar&apos;s wetlands, ethical sourcing, and an uncompromising commitment to bringing authentic, farm-fresh makhana from our homeland to tables across India and the world.
+              Born in Purnea, Bihar—the heart of the Kosi region—Avrelle connects centuries of makhana heritage with modern processing standards. Sourcing raw Guria seeds across Kishanganj, Purnea, and Saharsa, we partner with Farmer Producer Companies to bring authentic makhana directly from its place of origin to tables across the world.
             </p>
           </div>
 

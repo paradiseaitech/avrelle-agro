@@ -51,7 +51,7 @@ export function CorporateShowcase() {
 
             <div className="relative overflow-hidden rounded-lg sm:rounded-xl border border-beige-200 bg-ivory-100 p-2 sm:p-3">
               <img
-                src="/brand/makhana_hero.jpeg"
+                src="/brand/makhana_hero_new.png"
                 alt="Harvesting, roasting and sorting authentic Mithila makhana"
                 width={800}
                 height={500}
@@ -269,30 +269,29 @@ export function CorporateShowcase() {
             </div>
           </div>
 
-          {/* Channel 2: Global Exports */}
-          <div className="relative overflow-hidden rounded-xl sm:rounded-2xl bg-forest-900 p-5 sm:p-8 lg:p-10 text-ivory-100 botanical-grid flex flex-col justify-between">
-            <div className="pointer-events-none absolute inset-2 sm:inset-4 border border-gold-500/20" aria-hidden="true" />
+          {/* Channel 2: Global Exports - Light Theme */}
+          <div className="relative overflow-hidden rounded-xl sm:rounded-2xl border border-beige-300 bg-ivory-50 p-5 sm:p-8 lg:p-10 text-charcoal-900 shadow-sm flex flex-col justify-between">
             <div className="relative">
-              <div className="inline-flex items-center gap-1.5 rounded bg-gold-500/20 px-2.5 py-0.5 text-[10.5px] sm:text-[11px] font-bold uppercase tracking-wider text-gold-300 border border-gold-500/40">
-                <Ship className="h-3.5 w-3.5" /> Global Maritime Exports
+              <div className="inline-flex items-center gap-1.5 rounded bg-gold-50 px-2.5 py-0.5 text-[10.5px] sm:text-[11px] font-bold uppercase tracking-wider text-gold-800 border border-gold-300">
+                <Ship className="h-3.5 w-3.5 text-gold-600" /> Global Maritime Exports
               </div>
-              <h3 className="mt-3 font-serif text-[22px] xs:text-[24px] sm:text-[30px] font-bold text-ivory-50 leading-tight">
+              <h3 className="mt-3 font-serif text-[22px] xs:text-[24px] sm:text-[30px] font-bold text-charcoal-900 leading-tight">
                 International Container Shipping
               </h3>
-              <p className="mt-2.5 sm:mt-3 text-[13.5px] sm:text-[14.5px] leading-relaxed text-ivory-100/85 font-light">
+              <p className="mt-2.5 sm:mt-3 text-[13.5px] sm:text-[14.5px] leading-relaxed text-muted-grey font-normal">
                 Supplying international food importers, specialty retail brands, and food manufacturers with 20ft / 40ft FCL container freight via Kolkata and Haldia seaports.
               </p>
-              <ul className="mt-4 sm:mt-5 space-y-2 text-[12.5px] sm:text-[13.5px] text-ivory-100/90">
+              <ul className="mt-4 sm:mt-5 space-y-2 text-[12.5px] sm:text-[13.5px] text-charcoal-800">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-gold-400 shrink-0" />
+                  <CheckCircle2 className="h-4 w-4 text-gold-600 shrink-0" />
                   <span>Incoterms: FOB Kolkata/Haldia, CIF, CFR, Ex-Works</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-gold-400 shrink-0" />
+                  <CheckCircle2 className="h-4 w-4 text-gold-600 shrink-0" />
                   <span>Phytosanitary &amp; ISPM-15 palletized export packing</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-gold-400 shrink-0" />
+                  <CheckCircle2 className="h-4 w-4 text-gold-600 shrink-0" />
                   <span>Full trade documentation: COO, COA, B/L, Fumigation</span>
                 </li>
               </ul>

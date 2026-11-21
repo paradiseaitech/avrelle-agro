@@ -79,7 +79,7 @@ export function OurOriginSection() {
             <div className="relative">
               <div className="relative overflow-hidden rounded-2xl border border-beige-300 bg-ivory-100 p-2 sm:p-3 shadow-md">
                 <img
-                  src="/brand/makhana_hero.jpeg"
+                  src="/brand/makhana_hero_new.png"
                   alt="Traditional makhana harvesting in Bihar wetlands and clay-oven roasting"
                   width={800}
                   height={500}

@@ -35,19 +35,19 @@ export function RetailVsBulk() {
             </Link>
           </div>
 
-          <div className="relative overflow-hidden bg-forest-900 p-8 text-ivory-100 botanical-grid sm:p-10">
-            <div className="pointer-events-none absolute inset-4 border border-gold-500/20" aria-hidden="true" />
+          <div className="relative overflow-hidden rounded-2xl border border-gold-500/30 bg-ivory-100 p-8 text-charcoal-900 sm:p-10 shadow-sm">
             <div className="relative">
-              <p className="text-eyebrow !text-gold-400">For Businesses</p>
-              <h3 className="mt-3 font-serif text-[26px] text-ivory-50 sm:text-[30px]">
+              <p className="text-eyebrow">For Businesses</p>
+              <h3 className="mt-3 font-serif text-[26px] text-charcoal-900 sm:text-[30px] font-bold">
                 Source Makhana in Bulk
               </h3>
-              <p className="mt-4 text-[14.5px] leading-relaxed text-ivory-100/85">
+              <span className="ornament-line mt-3 block" aria-hidden="true" />
+              <p className="mt-4 text-[14.5px] leading-relaxed text-muted-grey">
                 Official wholesale supply direct from Purnea, Bihar. Transparent 8-tier quotation
                 starting from ₹350/kg up to ₹1,275/kg for 6+ HP. Packed in standard 8 kg White PP bags
                 with 100μ liners for industrial distributors, exporters, and manufacturers.
               </p>
-              <ul className="mt-6 space-y-2.5 text-[13.5px] text-ivory-100/90">
+              <ul className="mt-6 space-y-2.5 text-[13.5px] text-charcoal-800">
                 {[
                   "8 commercial tiers: 3 Suta to 6+ HP (Ref: AVA/QTN/2026/038)",
                   "Standard 8 kg White PP bags with 100μ moisture liner",
@@ -55,12 +55,12 @@ export function RetailVsBulk() {
                   "Instant quotation calculator & letterhead download",
                 ].map((t) => (
                   <li key={t} className="flex items-start gap-2.5">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400" aria-hidden="true" />
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-600" aria-hidden="true" />
                     {t}
                   </li>
                 ))}
               </ul>
-              <Link href="/bulk-orders" className="btn-gold mt-8">
+              <Link href="/bulk-orders" className="btn-gold mt-8 shadow-sm">
                 View Bulk Rate Card & Quotation
               </Link>
             </div>
