@@ -18,18 +18,23 @@ import { GIBadge } from "@/components/site/gi-badge";
 export const metadata: Metadata = {
   title: "Mithila Makhana GI-696 Authorized User Recognition | AVRELLE AGRO",
   description:
-    "AVRELLE AGRO PRODUCTS PRIVATE LIMITED is an officially recognized Authorized User of Mithila Makhana (GI-696) under certificate AU/48155/GI/696/76, based in Purnia, Bihar, India.",
+    "AVRELLE AGRO PRODUCTS PRIVATE LIMITED is an officially recognized Authorized User of Mithila Makhana (GI-696) under certificate AU/48155/GI/696/76, based in Purnea, Bihar, India.",
   keywords: [
     "Mithila Makhana",
     "GI Authorized User Mithila Makhana",
     "GI-696",
     "AU/48155/GI/696/76",
+    "GI Tagged Makhana Bihar",
+    "Authentic Mithila Makhana Certificate",
     "Makhana company in Bihar",
-    "Makhana supplier in Purnia",
+    "Makhana supplier in Purnea",
     "Fox nuts supplier India",
     "Makhana wholesale",
     "Mithila Makhana bulk supply",
   ],
+  alternates: {
+    canonical: "/mithila-makhana-gi-recognition",
+  },
 };
 
 export default async function GIRecognitionPage() {

@@ -4,9 +4,21 @@ import { listPublishedGrades } from "@/lib/db-data";
 import { GradeComparison } from "@/components/home/grade-comparison";
 
 export const metadata: Metadata = {
-  title: "Makhana Grades — Understanding the Suta Grading System",
+  title: "Commercial Makhana Grades (3 to 6+ Suta) | AVRELLE AGRO Purnea",
   description:
-    "Understand makhana (fox nut) grades: 3 Suta, 4 Suta, 5 Suta, 6+ Suta and Thurr(i), with indicative size ranges and typical uses from AVRELLE AGRO, Purnea, Bihar.",
+    "Comprehensive size and quality guide for commercial Mithila Makhana: 3 Suta, 4 Suta, 5 Suta, 6 Suta, and Jumbo 6+ Suta. Direct ex-factory supply from Purnea, Bihar.",
+  keywords: [
+    "Makhana Grades",
+    "Makhana Suta Chart",
+    "6 Suta Jumbo Makhana",
+    "5 Suta Makhana Size",
+    "4 Suta Makhana Wholesale",
+    "Fox Nuts Size Guide",
+    "Graded Makhana Price Bihar",
+  ],
+  alternates: {
+    canonical: "/grades",
+  },
 };
 
 export default async function GradesPage() {

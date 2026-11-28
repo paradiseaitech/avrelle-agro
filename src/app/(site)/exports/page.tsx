@@ -19,9 +19,21 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Global Makhana Exports & International Supply | AVRELLE AGRO PVT LTD",
+  title: "Makhana Exporter India — Containerized Ocean Freight & Global Supply | GI-696",
   description:
-    "AVRELLE AGRO's international export desk. Sourcing and exporting premium Bihar phool makhana (fox nuts) worldwide with FCL/LCL container logistics, phytosanitary compliance, and export packaging.",
+    "AVRELLE AGRO's international export desk. Sourcing and exporting premium Bihar phool makhana (fox nuts) worldwide with FCL/LCL container logistics via Kolkata/Haldia port, phytosanitary compliance, and export packaging.",
+  keywords: [
+    "Makhana Exporter India",
+    "Fox Nuts Export Kolkata Port",
+    "Mithila Makhana International Trade",
+    "GI Tagged Makhana Exporter",
+    "Phool Makhana FCL Container",
+    "Lotus Seeds Supplier Global",
+    "Phytosanitary Certified Makhana",
+  ],
+  alternates: {
+    canonical: "/exports",
+  },
 };
 
 const LOGISTICS_CAPABILITIES = [

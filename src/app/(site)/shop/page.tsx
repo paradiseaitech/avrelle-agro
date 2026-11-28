@@ -7,9 +7,22 @@ import { SampleDataNotice } from "@/components/site/sample-data-notice";
 import { ShopControls } from "@/components/shop/shop-controls";
 
 export const metadata: Metadata = {
-  title: "Shop Premium Makhana — 100g, 200g, 400g, 500g & 1 kg Packs",
+  title: "Buy Phool Makhana & Makhana Powder Online | Best Rates in India — AVRELLE AGRO",
   description:
-    "Buy authentic phool makhana (fox nuts) directly from Purnea, Bihar in 100g, 200g, 400g, 500g, and 1 kg retail packs with Cash on Delivery across India.",
+    "Order authentic GI-tagged Mithila Makhana directly from Purnea, Bihar. Available in 100g, 200g, 400g, 500g, 1 kg packs & 100% Pure Makhana Powder (₹129). Free shipping & Cash on Delivery across India.",
+  keywords: [
+    "Buy Makhana Online",
+    "Phool Makhana 500g Price",
+    "1kg Makhana Packet Online",
+    "Makhana Powder 100g Buy",
+    "Roasted Makhana Pack",
+    "Mithila Makhana Online Order",
+    "Cash on Delivery Makhana",
+    "Best Quality Fox Nuts India",
+  ],
+  alternates: {
+    canonical: "/shop",
+  },
 };
 
 export default async function ShopPage({

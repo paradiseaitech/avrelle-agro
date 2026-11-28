@@ -35,7 +35,7 @@ export function FarmerNetworkSection() {
       <div className="section-shell">
         <div className="rounded-3xl border border-beige-300 bg-white p-6 sm:p-10 lg:p-12 shadow-sm">
           <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-            
+
             {/* Left Column: Content */}
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-50 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-gold-800">

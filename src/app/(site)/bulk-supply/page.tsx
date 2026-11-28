@@ -20,9 +20,22 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "B2B Bulk Supply & Official Wholesale Makhana Rate Card | AVRELLE AGRO",
+  title: "Makhana Wholesale & Bulk Supply — Ex-Factory Rate Card Bihar | AVRELLE AGRO",
   description:
-    "Official wholesale phool makhana rate quotation (Ref: AVA/QTN/2026/038). Direct-from-source bulk supply in 8 kg White PP bags with 100μ liner for wholesalers, FMCG manufacturers, and exporters.",
+    "Official wholesale phool makhana rate quotation (Ref: AVA/QTN/2026/038). Direct-from-source bulk supply in 8 kg White PP bags with 100μ liner for wholesalers, FMCG manufacturers, and exporters. Ex-factory Purnea, Bihar.",
+  keywords: [
+    "Makhana Wholesale Rate",
+    "Bulk Makhana Supplier Bihar",
+    "8kg Makhana Bag Price",
+    "Makhana Ex-Factory Rates",
+    "Phool Makhana Wholesaler Purnea",
+    "Commercial Fox Nuts Supply",
+    "Makhana Rate Card Today",
+    "FMCG Makhana Raw Material",
+  ],
+  alternates: {
+    canonical: "/bulk-supply",
+  },
 };
 
 const TARGET_BUYERS = [

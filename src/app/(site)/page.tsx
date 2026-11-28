@@ -14,20 +14,25 @@ import { FinalCTASection } from "@/components/home/final-cta-section";
 import { ContactStrip } from "@/components/home/contact-strip";
 
 export const metadata: Metadata = {
-  title: "AVRELLE AGRO | Authorized User of Mithila Makhana GI-696",
+  title: "AVRELLE AGRO — Buy Mithila Makhana Online | Wholesale Fox Nuts Manufacturer & Exporter Bihar",
   description:
-    "Discover AVRELLE AGRO PRODUCTS PRIVATE LIMITED, an officially recognized Authorized User of Mithila Makhana (GI-696), based in Purnea, Bihar, India. Explore our makhana collection, farm-to-market journey, and bulk supply.",
+    "Officially recognized Authorized User of Mithila Makhana (GI-696). Buy premium retail packs (100g, 200g, 500g, 1kg), 100% pure Makhana Powder (₹129), or submit bulk wholesale enquiries. Direct from Purnea, Bihar.",
   keywords: [
-    "Mithila Makhana",
-    "GI Authorized User Mithila Makhana",
-    "Makhana company in Bihar",
-    "Makhana supplier in Purnea",
-    "Fox nuts supplier India",
-    "Makhana wholesale",
-    "Mithila Makhana bulk supply",
-    "GI-696",
-    "AU/48155/GI/696/76",
+    "Buy Mithila Makhana Online",
+    "Makhana Manufacturer Bihar",
+    "Phool Makhana Wholesale Price",
+    "Makhana Supplier in Purnea",
+    "GI-696 Mithila Makhana",
+    "Fox Nuts Export India",
+    "Makhana Powder 100g Price",
+    "Roasted Makhana Online",
+    "Jumbo 6 Suta Makhana",
+    "Raw Guria Seeds Bihar",
+    "Best Makhana Brand",
   ],
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default async function HomePage() {
