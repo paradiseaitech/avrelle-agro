@@ -39,42 +39,44 @@ export function PurchasePanel({ product }: { product: ProductDetail }) {
         {product.usesSamplePrices && <SamplePriceChip />}
       </div>
 
-      {/* Variant selection */}
-      <fieldset className="mt-7">
-        <legend className="field-label">Pack size</legend>
-        <div className="flex flex-wrap gap-2.5">
-          {product.variants.map((v) => {
-            const selected = v.id === variant.id;
-            const vSoldOut = v.stock <= 0;
-            return (
-              <button
-                key={v.id}
-                type="button"
-                onClick={() => {
-                  setVariantId(v.id);
-                  setQuantity(1);
-                }}
-                disabled={vSoldOut}
-                aria-pressed={selected}
-                className={`relative border px-4 py-2.5 text-left transition-colors ${selected
-                  ? "border-forest-800 bg-forest-800 text-ivory-100"
-                  : "border-beige-300 bg-white text-ink-800 hover:border-forest-600"
-                  } ${vSoldOut ? "cursor-not-allowed opacity-45" : ""}`}
-              >
-                <span className="block text-[13.5px] font-semibold">{v.label}</span>
-                <span className={`block text-[12px] ${selected ? "text-gold-300" : "text-ink-500"}`}>
-                  {formatINR(v.pricePaise)}
-                </span>
-                {vSoldOut && (
-                  <span className="absolute -top-2 right-2 bg-ivory-100 px-1.5 text-[9.5px] font-bold uppercase tracking-wider text-danger-600">
-                    Sold out
+      {/* Variant selection - only if multiple variants exist */}
+      {product.variants.length > 1 && (
+        <fieldset className="mt-7">
+          <legend className="field-label">Pack size</legend>
+          <div className="flex flex-wrap gap-2.5">
+            {product.variants.map((v) => {
+              const selected = v.id === variant.id;
+              const vSoldOut = v.stock <= 0;
+              return (
+                <button
+                  key={v.id}
+                  type="button"
+                  onClick={() => {
+                    setVariantId(v.id);
+                    setQuantity(1);
+                  }}
+                  disabled={vSoldOut}
+                  aria-pressed={selected}
+                  className={`relative border px-4 py-2.5 text-left transition-colors ${selected
+                    ? "border-forest-800 bg-forest-800 text-ivory-100"
+                    : "border-beige-300 bg-white text-ink-800 hover:border-forest-600"
+                    } ${vSoldOut ? "cursor-not-allowed opacity-45" : ""}`}
+                >
+                  <span className="block text-[13.5px] font-semibold">{v.label}</span>
+                  <span className={`block text-[12px] ${selected ? "text-gold-300" : "text-ink-500"}`}>
+                    {formatINR(v.pricePaise)}
                   </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
-      </fieldset>
+                  {vSoldOut && (
+                    <span className="absolute -top-2 right-2 bg-ivory-100 px-1.5 text-[9.5px] font-bold uppercase tracking-wider text-danger-600">
+                      Sold out
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+      )}
 
       {/* Stock status */}
       <p className="mt-4 text-[13px] font-medium">

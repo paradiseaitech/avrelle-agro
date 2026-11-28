@@ -136,6 +136,24 @@ const SAMPLE_PRODUCTS: SampleProduct[] = [
     featured: true,
     variants: FIVE_PACK_VARIANTS,
   },
+  {
+    slug: "powdered-makhana-100g",
+    name: "AVRELLE Pure Makhana Powder — 100g Pack",
+    tagline: "100% pure micro-milled fox nut powder for health, bakery & wellness.",
+    description:
+      "Made from 100% natural, roasted Mithila fox nuts finely micro-milled into pure, preservative-free makhana powder. Ideal for smoothies, baby food, health shakes, gluten-free baking, and traditional kheer or desserts.",
+    featured: true,
+    variants: [
+      {
+        label: "100 g",
+        weightG: 100,
+        pricePaise: 12900,
+        compareAtPricePaise: 16900,
+        stock: 100,
+        sku: "AVG-PWD-100G",
+      },
+    ],
+  },
 ];
 
 async function seedProducts(_gradeIds: Record<string, string>) {

@@ -48,6 +48,13 @@ export const metadata: Metadata = {
       "Officially recognized Authorized User of Mithila Makhana (GI-696). Carefully sourced, graded, and processed fox nuts from Purnia, Bihar.",
     url: siteUrl,
   },
+  icons: {
+    icon: [
+      { url: "/brand/logo.jpeg" },
+    ],
+    shortcut: "/brand/logo.jpeg",
+    apple: "/brand/logo.jpeg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

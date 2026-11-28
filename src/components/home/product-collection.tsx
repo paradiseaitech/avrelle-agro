@@ -51,6 +51,18 @@ const COLLECTIONS: ProductCollectionItem[] = [
     ctaText: "Shop Roasted",
   },
   {
+    id: "powdered-makhana",
+    name: "Powdered Makhana",
+    category: "Superfood Flour",
+    description:
+      "100% pure micro-milled fox nut powder for wellness shakes, baby nutrition, and gluten-free baking.",
+    rateLabel: "100g Trial Pack",
+    priceNote: "Retail ₹129 / pack",
+    image: "/brand/100g.png",
+    href: "/product/powdered-makhana-100g",
+    ctaText: "Shop Powdered",
+  },
+  {
     id: "flavoured-makhana",
     name: "Flavoured Makhana",
     category: "Gourmet Healthy Snacking",
@@ -58,7 +70,7 @@ const COLLECTIONS: ProductCollectionItem[] = [
       "Seasoned with natural Indian spices and delicate herbs for wholesome daily wellness.",
     rateLabel: "Specialty Line",
     priceNote: "Artisanal Seasonings",
-    image: "/brand/100g.png",
+    image: "/brand/200g.png",
     href: "/products#flavoured-makhana",
     ctaText: "Discover Flavours",
   },
@@ -77,12 +89,12 @@ export function ProductCollection() {
           </h2>
           <span className="ornament-line mt-3 block mx-auto" aria-hidden="true" />
           <p className="mt-4 text-[15px] sm:text-[16px] text-muted-grey">
-            Authentic Mithila Makhana across four signature presentations, tailored for both retail consumers and commercial wholesale buyers.
+            Authentic Mithila Makhana across signature presentations, tailored for both retail consumers and commercial wholesale buyers.
           </p>
         </div>
 
-        {/* 4 Cards Grid */}
-        <div className="mt-12 sm:mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {/* 5 Cards Grid */}
+        <div className="mt-12 sm:mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {COLLECTIONS.map((item) => (
             <div
               key={item.id}

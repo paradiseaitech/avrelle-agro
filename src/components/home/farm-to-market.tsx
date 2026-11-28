@@ -2,12 +2,14 @@ import Link from "next/link";
 import { 
   Sprout, 
   MapPin, 
-  Layers, 
   Flame, 
-  Package, 
+  Layers, 
+  Thermometer, 
   Globe2, 
   ArrowRight,
-  CheckCircle2
+  CheckCircle2,
+  Cpu,
+  Hand
 } from "lucide-react";
 
 interface Stage {
@@ -17,56 +19,63 @@ interface Stage {
   description: string;
   icon: typeof Sprout;
   tag: string;
+  phase: "Cultivation & Sourcing" | "Manual Primary Processing" | "Mechanical & Packaging" | "Market Distribution";
 }
 
 const STAGES: Stage[] = [
   {
     step: "01",
-    title: "Farming",
-    subtitle: "Sacred Wetland Cultivation",
-    description: "Traditional pond farming nurtured in natural freshwater wetlands of North Bihar.",
+    title: "Integrated Farming",
+    subtitle: "Cultivation Operations",
+    description: "Makhana cultivation supported by Avrelle's integrated farming operations in Bihar's natural freshwater wetlands.",
     icon: Sprout,
-    tag: "Terroir",
+    tag: "Own Farming",
+    phase: "Cultivation & Sourcing",
   },
   {
     step: "02",
-    title: "Sourcing",
-    subtitle: "Direct Grassroots Intake",
-    description: "Raw Guria seeds directly sourced from farming belts across Kishanganj, Purnea & Saharsa.",
+    title: "Raw Material Procurement",
+    subtitle: "7-District Sourcing Network",
+    description: "Raw Guria seeds sourced through our farming network and seven FPCs across the seven Makhana-producing districts of Bihar.",
     icon: MapPin,
-    tag: "Fair Sourcing",
+    tag: "7 FPC Network",
+    phase: "Cultivation & Sourcing",
   },
   {
     step: "03",
-    title: "Grading",
-    subtitle: "Multi-Tier Mesh Calibration",
-    description: "Precision size segregation from 3 Suta to 6+ Suta Jumbo pops for absolute uniformity.",
-    icon: Layers,
-    tag: "Sortex Sizing",
+    title: "Traditional Processing",
+    subtitle: "Manual Primary Operations",
+    description: "Traditional manual operations including seed cleaning, grading, pre-heating, tempering, roasting and artisanal popping.",
+    icon: Flame,
+    tag: "Skilled Craft",
+    phase: "Manual Primary Processing",
   },
   {
     step: "04",
-    title: "Processing",
-    subtitle: "Sanitary Thermal Roasting",
-    description: "Hygienic processing on SS304 surfaces with zero chemical bleaching or synthetic additives.",
-    icon: Flame,
-    tag: "Hygienic",
+    title: "Mechanical Processing",
+    subtitle: "Cleaning & Precision Grading",
+    description: "Mechanical cleaning, foreign-material removal, multi-stage grading, and colour sorting for consistent product standards.",
+    icon: Layers,
+    tag: "Colour Sorting",
+    phase: "Mechanical & Packaging",
   },
   {
     step: "05",
-    title: "Packaging",
-    subtitle: "Moisture Barrier Protection",
-    description: "Nitrogen-flushed retail pouches and heavy-duty 8 kg White PP bags to seal lasting crunch.",
-    icon: Package,
-    tag: "Sub-3% Moisture",
+    title: "Controlled Storage & Packaging",
+    subtitle: "Cold Room & Food-Grade Packs",
+    description: "Cold-room storage and hygienic packaging to protect product quality, moisture control, and careful handling.",
+    icon: Thermometer,
+    tag: "Cold Room",
+    phase: "Mechanical & Packaging",
   },
   {
     step: "06",
-    title: "Market",
-    subtitle: "Domestic & Global Dispatch",
-    description: "Seamless fulfillment for Indian households, national wholesale distributors, and export containers.",
+    title: "Market Distribution",
+    subtitle: "Retail, Bulk & Global Desks",
+    description: "Carefully processed Makhana supplied to retail consumers, wholesale buyers, and commercial export markets.",
     icon: Globe2,
-    tag: "Worldwide",
+    tag: "Domestic & Global",
+    phase: "Market Distribution",
   },
 ];
 
@@ -77,20 +86,33 @@ export function FarmToMarket() {
         
         {/* Section Header */}
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-eyebrow">Traceable Lifecycle</p>
+          <p className="text-eyebrow">Integrated Sourcing &amp; Processing Journey</p>
           <h2 className="mt-2 font-serif text-[30px] sm:text-[38px] lg:text-[44px] font-bold text-charcoal-900 tracking-tight">
             From Farm to Market
           </h2>
           <span className="ornament-line mt-3 block mx-auto" aria-hidden="true" />
           <p className="mt-4 text-[15.5px] sm:text-[17px] leading-relaxed text-muted-grey max-w-2xl mx-auto">
-            Every batch carries the journey of Bihar&apos;s wetlands, local farming communities and careful processing.
+            Rooted in Bihar&apos;s traditional Makhana-processing practices, our process combines skilled manual operations with modern mechanical cleaning, grading and quality-control methods to deliver carefully processed Makhana.
           </p>
+
+          {/* Phase Distinction Pills */}
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-[12px]">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-gold-400 bg-gold-50 px-3 py-1 font-semibold text-gold-900">
+              <Hand className="h-3.5 w-3.5 text-gold-600" />
+              Phase 1: Traditional Manual Primary Processing
+            </span>
+            <span className="text-muted-grey">&rarr;</span>
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-sage-300 bg-sage-50 px-3 py-1 font-semibold text-sage-800">
+              <Cpu className="h-3.5 w-3.5 text-sage-600" />
+              Phase 2: Modern Mechanical Cleaning, Colour Sorting &amp; Cold Storage
+            </span>
+          </div>
         </div>
 
         {/* Desktop Horizontal Timeline / 6 Stages Grid */}
-        <div className="relative mt-14 sm:mt-18">
+        <div className="relative mt-12 sm:mt-16">
           
-          {/* Subtle connecting track line on desktop */}
+          {/* Connecting track line on desktop */}
           <div 
             className="hidden xl:block absolute top-[42px] left-[6%] right-[6%] h-[2px] bg-gradient-to-r from-gold-300 via-sage-300 to-gold-400 z-0" 
             aria-hidden="true"
@@ -99,18 +121,33 @@ export function FarmToMarket() {
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 relative z-10">
             {STAGES.map((s, idx) => {
               const Icon = s.icon;
+              const isManualPhase = idx === 2;
+              const isMechanicalPhase = idx === 3 || idx === 4;
+
               return (
                 <div
                   key={s.step}
-                  className="group relative flex flex-col justify-between rounded-2xl border border-beige-300 bg-white p-5 shadow-xs transition-all duration-300 hover:border-gold-500 hover:shadow-md hover:-translate-y-1"
+                  className={`group relative flex flex-col justify-between rounded-2xl border p-5 shadow-xs transition-all duration-300 hover:shadow-md hover:-translate-y-1 ${
+                    isManualPhase
+                      ? "border-gold-300/80 bg-gradient-to-b from-gold-50/40 to-white"
+                      : isMechanicalPhase
+                      ? "border-sage-300/80 bg-gradient-to-b from-sage-50/30 to-white"
+                      : "border-beige-300 bg-white"
+                  }`}
                 >
                   <div>
-                    {/* Top Step Number Badge & Icon */}
+                    {/* Top Step Number Badge & Tag */}
                     <div className="flex items-center justify-between">
                       <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ivory-100 text-[12px] font-mono font-bold text-charcoal-900 border border-beige-200 group-hover:bg-gold-500 group-hover:text-white transition-colors">
                         {s.step}
                       </span>
-                      <span className="rounded-full bg-sage-50 px-2.5 py-0.5 text-[9.5px] font-semibold text-sage-700 border border-sage-200">
+                      <span className={`rounded-full px-2.5 py-0.5 text-[9.5px] font-semibold border ${
+                        isManualPhase
+                          ? "bg-gold-50 text-gold-800 border-gold-200"
+                          : isMechanicalPhase
+                          ? "bg-sage-50 text-sage-800 border-sage-200"
+                          : "bg-ivory-100 text-charcoal-700 border-beige-200"
+                      }`}>
                         {s.tag}
                       </span>
                     </div>
@@ -121,15 +158,15 @@ export function FarmToMarket() {
                     </div>
 
                     {/* Titles */}
-                    <h3 className="mt-3 font-serif text-[18px] font-bold text-charcoal-900">
+                    <h3 className="mt-3 font-serif text-[17px] font-bold text-charcoal-900 leading-snug">
                       {s.title}
                     </h3>
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-gold-700 mt-0.5">
+                    <p className="text-[10.5px] font-semibold uppercase tracking-wider text-gold-700 mt-0.5">
                       {s.subtitle}
                     </p>
 
                     {/* Short Description */}
-                    <p className="mt-2 text-[12.5px] leading-relaxed text-muted-grey">
+                    <p className="mt-2 text-[12px] leading-relaxed text-muted-grey">
                       {s.description}
                     </p>
                   </div>
@@ -156,9 +193,9 @@ export function FarmToMarket() {
           </Link>
           <Link
             href="/manufacturing"
-            className="btn-gold w-full sm:w-auto flex items-center justify-center gap-2 !py-3 !text-[12.5px]"
+            className="btn-gold w-full sm:w-auto flex items-center justify-center gap-2 !py-3 !text-[12.5px] shadow-sm"
           >
-            <span>Tour Our Purnea Facility</span>
+            <span>Explore Full 2-Phase Process Flow</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -167,4 +204,3 @@ export function FarmToMarket() {
     </section>
   );
 }
-

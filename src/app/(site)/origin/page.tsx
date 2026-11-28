@@ -76,8 +76,8 @@ const SOURCING_JOURNEY_STEPS = [
   },
   {
     step: "05",
-    phase: "Sortex Grading & Barrier Packaging",
-    desc: "Multi-tier size grading (3 Suta to 6+ Jumbo) with optical sorting and food-grade moisture barrier packaging ready for domestic and global shipment.",
+    phase: "Colour Sorting & Barrier Packaging",
+    desc: "Multi-tier size grading (4 Suta to 6+ Jumbo) with Colour Sorting and food-grade moisture barrier packaging ready for domestic and global shipment.",
     location: "Domestic & Export Dispatch",
   },
 ];

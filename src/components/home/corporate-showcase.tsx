@@ -1,15 +1,15 @@
 import Link from "next/link";
-import { 
-  Building2, 
-  MapPin, 
-  Factory, 
-  ShieldCheck, 
-  Users, 
-  Globe, 
-  Package, 
-  Layers, 
-  Flame, 
-  Sparkles, 
+import {
+  Building2,
+  MapPin,
+  Factory,
+  ShieldCheck,
+  Users,
+  Globe,
+  Package,
+  Layers,
+  Flame,
+  Sparkles,
   ArrowRight,
   CheckCircle2,
   Ship,
@@ -166,7 +166,7 @@ export function CorporateShowcase() {
               </h2>
               <span className="ornament-line mt-3 sm:mt-4 block" aria-hidden="true" />
               <p className="mt-4 sm:mt-5 text-[14px] sm:text-[15px] leading-relaxed text-ink-700 font-light">
-                Every batch entering our Purnia facility undergoes our 5-stage quality protocol: Guria seed grading, precision thermal roasting, optical &amp; manual defect elimination, digital moisture verification, and barrier-protected packaging.
+                Every batch entering our Purnia facility undergoes our quality protocol: Guria seed grading, traditional primary popping, mechanical cleaning, Colour Sorting, digital moisture verification, and barrier-protected packaging.
               </p>
 
               <div className="mt-5 space-y-2.5 text-[13px] sm:text-[13.5px] text-ink-700">

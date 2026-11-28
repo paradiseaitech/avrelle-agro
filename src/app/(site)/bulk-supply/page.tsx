@@ -34,7 +34,7 @@ const TARGET_BUYERS = [
   {
     role: "FMCG Snack Food Manufacturers",
     need: "Low-moisture, uniform pop nuts optimized for high-speed automated seasoning and packing.",
-    solution: "Sub-3% roast benchmarking, Sortex cleaned, and optical defect screening.",
+    solution: "Sub-3% roast benchmarking, mechanical cleaning, and high-precision Colour Sorting.",
   },
   {
     role: "Modern Retail Supermarket Chains",

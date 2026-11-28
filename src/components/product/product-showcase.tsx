@@ -234,57 +234,59 @@ export function ProductShowcase({ product, initialVariantId }: ProductShowcasePr
           {product.usesSamplePrices && <SamplePriceChip />}
         </div>
 
-        {/* Variant selection */}
-        <fieldset className="mt-7">
-          <div className="flex items-center justify-between mb-2">
-            <legend className="field-label !mb-0 font-semibold text-forest-950">
-              Select Pack Size:
-            </legend>
-            <span className="text-[12px] font-medium text-gold-700">
-              Selected: {selectedVariant.label}
-            </span>
-          </div>
+        {/* Variant selection - only shown if multiple pack size options exist */}
+        {product.variants.length > 1 && (
+          <fieldset className="mt-7">
+            <div className="flex items-center justify-between mb-2">
+              <legend className="field-label !mb-0 font-semibold text-forest-950">
+                Select Pack Size:
+              </legend>
+              <span className="text-[12px] font-medium text-gold-700">
+                Selected: {selectedVariant.label}
+              </span>
+            </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-            {product.variants.map((v) => {
-              const selected = v.id === selectedVariant.id;
-              const vSoldOut = v.stock <= 0;
-              return (
-                <button
-                  key={v.id}
-                  type="button"
-                  onClick={() => handleVariantChange(v.id)}
-                  disabled={vSoldOut}
-                  aria-pressed={selected}
-                  className={`relative cursor-pointer rounded-lg border-2 p-3 text-left transition-all ${
-                    selected
-                      ? "border-forest-900 bg-forest-900 text-ivory-100 shadow-md ring-2 ring-gold-400"
-                      : "border-beige-300 bg-white text-ink-800 hover:border-gold-500 hover:bg-gold-50/40"
-                  } ${vSoldOut ? "cursor-not-allowed opacity-45 line-through" : ""}`}
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="block text-[14px] font-bold">{v.label}</span>
-                    {selected && (
-                      <span className="h-2 w-2 rounded-full bg-gold-400" aria-hidden="true" />
-                    )}
-                  </div>
-                  <span
-                    className={`mt-1 block text-[13px] font-medium ${
-                      selected ? "text-gold-300" : "text-forest-800"
-                    }`}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              {product.variants.map((v) => {
+                const selected = v.id === selectedVariant.id;
+                const vSoldOut = v.stock <= 0;
+                return (
+                  <button
+                    key={v.id}
+                    type="button"
+                    onClick={() => handleVariantChange(v.id)}
+                    disabled={vSoldOut}
+                    aria-pressed={selected}
+                    className={`relative cursor-pointer rounded-lg border-2 p-3 text-left transition-all ${
+                      selected
+                        ? "border-forest-900 bg-forest-900 text-ivory-100 shadow-md ring-2 ring-gold-400"
+                        : "border-beige-300 bg-white text-ink-800 hover:border-gold-500 hover:bg-gold-50/40"
+                    } ${vSoldOut ? "cursor-not-allowed opacity-45 line-through" : ""}`}
                   >
-                    {formatINR(v.pricePaise)}
-                  </span>
-                  {vSoldOut && (
-                    <span className="mt-1 block text-[10px] font-bold uppercase tracking-wider text-danger-600">
-                      Sold out
+                    <div className="flex items-center justify-between">
+                      <span className="block text-[14px] font-bold">{v.label}</span>
+                      {selected && (
+                        <span className="h-2 w-2 rounded-full bg-gold-400" aria-hidden="true" />
+                      )}
+                    </div>
+                    <span
+                      className={`mt-1 block text-[13px] font-medium ${
+                        selected ? "text-gold-300" : "text-forest-800"
+                      }`}
+                    >
+                      {formatINR(v.pricePaise)}
                     </span>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </fieldset>
+                    {vSoldOut && (
+                      <span className="mt-1 block text-[10px] font-bold uppercase tracking-wider text-danger-600">
+                        Sold out
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </fieldset>
+        )}
 
         {/* Stock status */}
         <p className="mt-4 text-[13px] font-medium">

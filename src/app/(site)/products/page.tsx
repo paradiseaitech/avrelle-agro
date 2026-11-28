@@ -19,7 +19,7 @@ import { GIBadge } from "@/components/site/gi-badge";
 export const metadata: Metadata = {
   title: "Our Products — Pure, Versatile, and Crafted to Perfection | AVRELLE AGRO",
   description:
-    "Explore Avrelle Agro's complete makhana portfolio across 4 primary categories: Raw Makhana, Graded Makhana (4 Suta to 6 Suta+), Roasted Makhana, and Flavoured Makhana. Sourced from Guria seeds in Purnea, Bihar.",
+    "Explore Avrelle Agro's complete makhana portfolio across 5 primary categories: Raw Makhana, Graded Makhana (4 Suta to 6 Suta+), Roasted Makhana, Flavoured Makhana, and Powdered Makhana. Sourced from Guria seeds in Purnea, Bihar.",
   keywords: [
     "Makhana product range",
     "Raw makhana Bihar",
@@ -135,6 +135,26 @@ const PRODUCT_CATEGORIES = [
     bulkLink: "/contact",
     bulkText: "Discuss Custom Flavor Development",
   },
+  {
+    id: "powdered-makhana",
+    number: "05",
+    title: "Powdered Makhana (Superfood Flour)",
+    lead: "100% pure, unadulterated micro-milled fox nut powder crafted from premium popped kernels. A nutrient-dense, gluten-free superfood flour perfect for wellness smoothies, baby nutrition, baking, and traditional Indian desserts.",
+    badge: "Nutrient-Dense Superfood",
+    packSizes: ["100g Trial Pouch (₹129)", "500g Kitchen Pack", "Bulk Industrial Supply (60–80 Mesh)"],
+    specs: [
+      { label: "Origin", value: "Wetlands of Bihar · Milled in Purnea" },
+      { label: "Milling Fineness", value: "60–80 Mesh Micro-Milled" },
+      { label: "Moisture Content", value: "< 3.0% (Moisture Protected)" },
+      { label: "Additives", value: "100% Pure Makhana · Zero Fillers or Starch" },
+    ],
+    image: "/brand/100g.png",
+    alt: "AVRELLE Pure Makhana Powder 100g pack",
+    retailLink: "/product/powdered-makhana-100g",
+    retailText: "Buy 100g Pack (₹129)",
+    bulkLink: "/bulk-supply",
+    bulkText: "Bulk 60–80 Mesh Industrial Enquiry",
+  },
 ];
 
 export default function ProductsPage() {
@@ -161,7 +181,7 @@ export default function ProductsPage() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
               <Package className="h-3.5 w-3.5 text-gold-600" />
-              <span>Complete Portfolio · 4 Categories</span>
+              <span>Complete Portfolio · 5 Categories</span>
             </div>
             <GIBadge variant="compact" />
           </div>
@@ -441,6 +461,69 @@ export default function ProductsPage() {
                 <Link href="/contact" className="btn-outline text-[13px] flex items-center justify-center gap-1.5 text-center">
                   <Building2 className="h-4 w-4" /> Discuss Custom Seasoning Development
                 </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* Category 5: Powdered Makhana */}
+          <div id="powdered-makhana" className="rounded-2xl border border-beige-300 bg-white p-4 sm:p-8 lg:p-10 shadow-sm transition-shadow hover:shadow-md">
+            <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+              <div>
+                <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-gold-700">
+                  <span className="rounded bg-gold-500/10 px-2 py-0.5 border border-gold-500/20">Category 05</span>
+                  <span>Superfood Flour &amp; Wellness</span>
+                </div>
+                <h2 className="mt-3 font-serif text-[28px] sm:text-[36px] font-bold text-forest-950">
+                  Powdered Makhana
+                </h2>
+                <p className="mt-4 text-[15px] sm:text-[16px] leading-relaxed text-ink-700 font-light">
+                  100% pure, unadulterated micro-milled fox nut powder crafted from premium popped kernels. A nutrient-dense, gluten-free superfood flour perfect for wellness smoothies, baby nutrition, healthy baking, and traditional Indian desserts.
+                </p>
+
+                {/* Technical Specifications */}
+                <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 border-t border-beige-200 pt-5 text-[13px]">
+                  {PRODUCT_CATEGORIES[4].specs?.map((s, i) => (
+                    <div key={i} className="rounded bg-ivory-50 p-3 border border-beige-200">
+                      <span className="text-[10.5px] uppercase font-semibold text-ink-500 block">{s.label}</span>
+                      <span className="font-medium text-forest-950 block mt-0.5">{s.value}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Available Pack Sizes */}
+                <div className="mt-5">
+                  <p className="text-[11.5px] font-bold uppercase tracking-wider text-forest-900 mb-2">Available Formats:</p>
+                  <div className="flex flex-wrap gap-2 text-[11.5px]">
+                    {PRODUCT_CATEGORIES[4].packSizes.map((p, i) => (
+                      <span key={i} className="rounded border border-beige-300 bg-ivory-100 px-2.5 py-1 text-ink-700 font-medium">
+                        {p}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* CTAs */}
+                <div className="mt-8 flex flex-col sm:flex-row gap-2.5 sm:gap-3 items-stretch sm:items-center">
+                  <Link href="/product/powdered-makhana-100g" className="btn-primary text-[13px] flex items-center justify-center gap-1.5 text-center">
+                    <ShoppingBag className="h-4 w-4" /> Buy 100g Pack (₹129)
+                  </Link>
+                  <Link href="/bulk-supply" className="btn-outline text-[13px] flex items-center justify-center gap-1.5 text-center">
+                    <Building2 className="h-4 w-4" /> Bulk 60–80 Mesh Industrial Enquiry
+                  </Link>
+                </div>
+              </div>
+
+              {/* Product Visual */}
+              <div className="rounded-xl border border-beige-200 bg-ivory-50 p-6 flex flex-col items-center justify-center text-center">
+                <img
+                  src="/brand/100g.png"
+                  alt="AVRELLE Pure Makhana Powder 100g pack"
+                  className="max-h-72 w-auto object-contain transition-transform hover:scale-105 duration-300"
+                />
+                <div className="mt-4 pt-3 border-t border-beige-200 w-full flex items-center justify-between text-[11px] font-mono text-ink-500">
+                  <span>60–80 Mesh Pure Powder</span>
+                  <span className="text-gold-700 font-semibold">₹129 / 100g</span>
+                </div>
               </div>
             </div>
           </div>

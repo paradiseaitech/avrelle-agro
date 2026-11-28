@@ -16,20 +16,22 @@ import {
   FileCheck2,
   PackageCheck,
   SearchCheck,
-  BadgeCheck
+  BadgeCheck,
+  Thermometer,
+  Filter
 } from "lucide-react";
 import { GIBadge } from "@/components/site/gi-badge";
 
 export const metadata: Metadata = {
   title: "Quality Assurance — Uncompromising Quality, From Wetland to Pack | AVRELLE AGRO",
   description:
-    "Explore Avrelle Agro's 5-stage quality assurance protocol in Purnea, Bihar: Guria seed grading, hygienic precision processing, optical sorting, moisture verification, and finished product packaging integrity.",
+    "Explore Avrelle Agro's 5-stage quality assurance protocol in Purnea, Bihar: raw material inspection, traditional primary processing, mechanical cleaning & multi-stage grading, colour sorting, cold room storage, and hygienic packaging.",
   keywords: [
     "Makhana quality assurance",
     "Guria seed inspection",
     "Food hygiene standards Bihar",
     "Makhana moisture testing",
-    "Sortex makhana grading",
+    "Colour Sorter makhana grading",
     "Mithila Makhana GI-696",
   ],
 };
@@ -37,76 +39,76 @@ export const metadata: Metadata = {
 const QA_STAGES = [
   {
     stage: "Stage 1",
-    title: "Raw Seed Grading",
-    desc: "Strict inspection of Guria seeds for optimal size, density, and moisture balance prior to popping.",
-    metrics: "Size classification & moisture pre-check (<12% baseline)",
-    focus: "Density calibration, elimination of hollow/defective seeds, sand-free pre-cleaning.",
+    title: "Raw Material Inspection & Sourcing",
+    desc: "Rigorous intake screening of raw Guria seeds for optimal density, purity, and moisture levels, sourced via our integrated farming operations and 7 FPC network.",
+    metrics: "Density calibration & moisture baseline (<12%)",
+    focus: "Elimination of hollow, broken, or immature seeds; sand-free pre-cleaning across Bihar's growing districts.",
     icon: SearchCheck,
   },
   {
     stage: "Stage 2",
-    title: "Hygienic & Precision Processing",
-    desc: "Controlled roasting and popping methods designed to preserve natural nutrients, crunch, and purity without chemical additives or artificial enhancers.",
-    metrics: "Even thermal distribution & sand-tempered popping",
-    focus: "Zero artificial bleaching agents, 100% naturally popped white expanded phool makhana.",
+    title: "Traditional Primary Processing",
+    desc: "Skilled thermal pre-heating, tempering, roasting, and manual striking rooted in traditional Bihar methods to pop whole, pristine white kernels without chemical additives.",
+    metrics: "Even thermal expansion & natural artisanal popping",
+    focus: "Zero artificial bleaching agents; 100% naturally popped expanded Makhana with initial shell separation.",
     icon: Flame,
   },
   {
     stage: "Stage 3",
-    title: "Optical & Manual Sorting",
-    desc: "Multi-tier size grading (from standard grades to jumbo Suta makhana) and visual screening to eliminate broken pieces, husks, or foreign matter.",
-    metrics: "Sortex aspiration & vibratory grading screens",
-    focus: "3 Suta to 6+ Jumbo Suta segregation, manual conveyor table inspection for unpopped hard kernel removal.",
-    icon: Eye,
+    title: "Mechanical Cleaning & Multi-Stage Grading",
+    desc: "Pneumatic air aspirators remove dust, unpopped seeds, shell fragments, and visible organic impurities, followed by multi-deck vibratory screens for precision Suta sizing.",
+    metrics: "Pneumatic aspiration & circular multi-deck sieves",
+    focus: "Foreign matter elimination, shell separation, and precision sizing into 4 Suta, 5 Suta, 6 Suta, and Jumbo 6+ Suta.",
+    icon: Filter,
   },
   {
     stage: "Stage 4",
-    title: "Moisture & Shelf-Life Testing",
-    desc: "Precise moisture-level verification before sealing in food-grade, barrier-protected packaging to lock in crispness and freshness.",
-    metrics: "Controlled target: < 3.0% for roasted, < 9.5% for raw phool",
-    focus: "Digital moisture testing to halt microbial activity and ensure crunchy long shelf-life.",
-    icon: Droplets,
+    title: "Mechanical Colour Sorting & Quality Inspection",
+    desc: "Advanced high-speed Colour Sorter machinery inspects every kernel, instantly eliminating discoloured, burnt, or defective pieces for batch colour uniformity.",
+    metrics: "Colour Sorter ejection & conveyor inspection",
+    focus: "Elimination of charred spots and discolouration; verified batch visual consistency and structural integrity.",
+    icon: Sparkles,
   },
   {
     stage: "Stage 5",
-    title: "Finished Product Quality",
-    desc: "Comprehensive evaluation of consistency, cleanliness, freshness, product appearance, and packaging integrity before market release.",
-    metrics: "Hermetic seal integrity & tamper-evident verification",
-    focus: "Food-grade nitrogen flushing, airtight multi-layer barrier films, and batch-coded origin traceability.",
+    title: "Cold Room Storage & Hygienic Packaging",
+    desc: "Immediate climate-controlled cold room staging to preserve crunch, followed by minimal-contact packaging with nitrogen flushing and moisture-barrier seals.",
+    metrics: "Controlled RH & temperature cold storage; <3% roast / <9.5% raw phool moisture",
+    focus: "Hermetic sealing, food-grade nitrogen-flush pouches, 100-micron LDPE bulk liners, and batch lot identification.",
     icon: PackageCheck,
   },
 ];
 
 const QUALITY_HIGHLIGHTS = [
   {
-    title: "Raw Material Inspection",
-    desc: "Direct farm-gate screening of raw Guria seeds across Kishanganj, Purnea, and Saharsa, rejecting immature, broken, or insect-damaged harvests at the source.",
+    title: "Integrated Farming & Direct Sourcing",
+    desc: "Direct procurement through own farming operations and 7 Farmer Producer Companies across Bihar, ensuring close origin oversight and fresh seed supply.",
     icon: SearchCheck,
   },
   {
-    title: "Size & Grade Consistency",
-    desc: "Standardized multi-deck mechanical sieving producing uniform 3 Suta, 4 Suta, 5 Suta, and 6+ Jumbo lots without diameter blending or grade compromise.",
+    title: "Multi-Deck Suta Consistency",
+    desc: "Standardized vibratory multi-deck circular sieving producing uniform 4 Suta, 5 Suta, 6 Suta, and 6+ Jumbo lots without diameter blending or grade dilution.",
     icon: Layers,
   },
   {
-    title: "Processing Hygiene",
-    desc: "Sanitary stainless-steel contact surfaces (SS304), mandatory personnel cleanroom attire, and zero chemical whitening or artificial flavour enhancers.",
+    title: "Mechanical Colour Sorting",
+    desc: "State-of-the-art Colour Sorter equipment detecting and ejecting off-colour, spotted, or burnt kernels to guarantee pure white visual consistency.",
+    icon: Sparkles,
+  },
+  {
+    title: "Cold Room Moisture Retention",
+    desc: "Post-sorting climate-controlled cold room staging prevents moisture uptake and safeguards natural crunch, flavor, and long-term shelf stability.",
+    icon: Thermometer,
+  },
+  {
+    title: "Minimal Manual Handling",
+    desc: "Sanitary stainless-steel contact surfaces (SS304), enclosed mechanical conveyors, and cleanroom secondary packaging to minimize human touch.",
     icon: ShieldCheck,
   },
   {
-    title: "Moisture Verification",
-    desc: "Rigorous digital batch-level moisture auditing prior to packing, maintaining optimum crunch and preventing rancidity or texture degradation.",
-    icon: Droplets,
-  },
-  {
-    title: "Packaging Integrity",
-    desc: "Multi-layer barrier pouches for consumer retail and 100-micron LDPE liners inside heavy-duty 8kg PP bags for bulk wholesale transit.",
+    title: "Hygienic Barrier Packaging",
+    desc: "Nitrogen-flushed multi-layer pouches for retail and 100-micron LDPE-lined moisture-sealed 8kg PP bags for wholesale with batch-coded traceability.",
     icon: PackageCheck,
-  },
-  {
-    title: "Batch-Level Traceability",
-    desc: "Machine-readable lot numbering stamped on every container, connecting final retail and commercial packs back to regional FPC procurement clusters.",
-    icon: BadgeCheck,
   },
 ];
 
@@ -146,7 +148,10 @@ export default function QualityAssurancePage() {
 
           <div className="mt-4 max-w-3xl space-y-3 text-[16px] sm:text-[17px] leading-relaxed text-muted-grey">
             <p>
-              Quality is built into every stage, from sourcing raw Guria seeds to final packaging. Sourcing across Kishanganj, Purnea, and Saharsa through our Farmer Producer Company network ensures complete control and origin traceability.
+              Avrelle&apos;s raw material procurement is built on an integrated farming model, supported by its own farming operations and a network of seven Farmer Producer Companies (FPCs) spread across all seven Makhana-producing districts of Bihar.
+            </p>
+            <p className="text-[14.5px] text-muted-grey">
+              Through this sourcing network, we connect directly with farming communities to maintain a closer connection with Makhana&apos;s place of origin, backing it with traditional primary craft, mechanical cleaning, Colour Sorting, cold storage, and minimal manual handling.
             </p>
           </div>
 
@@ -173,12 +178,12 @@ export default function QualityAssurancePage() {
               The 5-Stage Purnia Facility Protocol
             </h2>
             <p className="mt-3 text-[15px] sm:text-[16px] text-ink-600 leading-relaxed font-light">
-              From raw Guria seed density analysis to precision thermal roasting and hermetic barrier packaging, each checkpoint guarantees purity and crunch.
+              From raw Guria seed density analysis to skilled artisanal popping, mechanical cleaning, Colour Sorting, and climate-controlled storage, each checkpoint guarantees purity and crunch.
             </p>
           </div>
 
           <div className="mt-14 space-y-6">
-            {QA_STAGES.map((s, idx) => (
+            {QA_STAGES.map((s) => (
               <div
                 key={s.stage}
                 className="relative rounded-2xl border border-beige-300 bg-white p-4 sm:p-8 shadow-sm transition-all hover:border-gold-500 hover:shadow-md"
@@ -256,7 +261,7 @@ export default function QualityAssurancePage() {
               Six Core Quality Highlights
             </h2>
             <p className="mt-3 text-[15px] sm:text-[16px] text-ink-600 leading-relaxed font-light">
-              How AVRELLE AGRO ensures complete consistency, hygiene, and confidence for brands and consumers alike.
+              How AVRELLE AGRO ensures complete consistency, hygiene, and confidence for commercial buyers and retail consumers alike.
             </p>
           </div>
 
@@ -324,7 +329,7 @@ export default function QualityAssurancePage() {
                   Corporate Content Verification &amp; Food Safety Standards
                 </span>
                 <p className="mt-0.5">
-                  Statements regarding direct Guria seed sourcing, optical sorting, moisture verification, zero chemical additives, and export-grade safety are client-provided operational descriptions. Formal laboratory COA (Certificate of Analysis) and batch-specific testing documents are available upon institutional request for wholesale and international export consignments.
+                  Statements regarding direct Guria seed sourcing, mechanical cleaning, Colour Sorting, cold room storage, moisture verification, zero chemical additives, and export-grade safety are client-provided operational descriptions. Formal laboratory COA (Certificate of Analysis) and batch-specific testing documents are available upon institutional request for wholesale and international export consignments.
                 </p>
               </div>
             </div>

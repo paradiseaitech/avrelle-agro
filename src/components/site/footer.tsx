@@ -59,13 +59,7 @@ export async function SiteFooter() {
         {/* Col 1: Brand & Corporate Address */}
         <div>
           <div className="flex items-center gap-3">
-            <img src="/brand/logo-mark.svg" alt="" width={42} height={42} className="h-10 w-10" aria-hidden="true" />
-            <div>
-              <p className="font-serif text-lg tracking-[0.14em] text-charcoal-900 font-bold">AVRELLE AGRO</p>
-              <p className="mt-0.5 text-[9px] font-semibold uppercase tracking-luxe text-gold-700">
-                Pvt Ltd · Mithila Makhana
-              </p>
-            </div>
+            <img src="/brand/logo.jpeg" alt="AVRELLE AGRO" width={140} height={55} className="h-11 w-auto object-contain rounded-sm" />
           </div>
           <p className="mt-4 font-serif text-[14px] italic text-gold-700">
             &ldquo;Bringing the Finest of Mithila Makhana to the World.&rdquo;

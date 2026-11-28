@@ -365,21 +365,12 @@ export function MobileNavToggle({ whatsapp }: { whatsapp: string }) {
             <div className="flex items-center justify-between border-b border-beige-200 px-4 py-3.5 sm:px-5 sm:py-4 bg-white/80 backdrop-blur-sm shrink-0">
               <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
                 <img
-                  src="/brand/logo-mark.svg"
-                  alt=""
-                  width={34}
-                  height={34}
-                  className="h-7 w-7 sm:h-8 sm:w-8 shrink-0"
-                  aria-hidden="true"
+                  src="/brand/logo.jpeg"
+                  alt="AVRELLE AGRO"
+                  width={110}
+                  height={44}
+                  className="h-8 w-auto shrink-0 object-contain rounded-xs"
                 />
-                <div className="flex flex-col min-w-0">
-                  <span className="font-serif text-[15px] sm:text-[17px] font-bold tracking-[0.12em] sm:tracking-[0.14em] text-charcoal-900 leading-none truncate">
-                    AVRELLE AGRO
-                  </span>
-                  <span className="text-[9px] sm:text-[9.5px] uppercase tracking-[0.16em] sm:tracking-[0.18em] text-gold-700 font-semibold mt-0.5 truncate">
-                    Mithila Makhana · Purnia
-                  </span>
-                </div>
               </div>
               <button
                 type="button"

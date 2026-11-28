@@ -7,7 +7,7 @@ export function OurOriginSection() {
       <div className="section-shell">
         <div className="rounded-3xl border border-beige-300 bg-white p-6 sm:p-10 lg:p-12 shadow-sm">
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-            
+
             {/* Left Column: Short Story & Terroir Highlights */}
             <div>
               <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-50 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-gold-800">
@@ -79,7 +79,7 @@ export function OurOriginSection() {
             <div className="relative">
               <div className="relative overflow-hidden rounded-2xl border border-beige-300 bg-ivory-100 p-2 sm:p-3 shadow-md">
                 <img
-                  src="/brand/makhana_hero_new.png"
+                  src="/brand/mithilla_rooted.jpg"
                   alt="Traditional makhana harvesting in Bihar wetlands and clay-oven roasting"
                   width={800}
                   height={500}
@@ -87,7 +87,7 @@ export function OurOriginSection() {
                 />
                 <div className="mt-3 flex items-center justify-between px-2 text-[12px] text-muted-grey">
                   <span>Mithila Basin · Wetland Ponds</span>
-                  <span className="font-semibold text-gold-700">100% Traceable Harvest</span>
+                  <span className="font-semibold text-gold-700">Verified Origin Sourcing</span>
                 </div>
               </div>
             </div>

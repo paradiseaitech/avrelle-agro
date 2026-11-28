@@ -167,14 +167,63 @@ export function getVariantPackagingImage(
   return "/brand/500g.png";
 }
 
+const POWDERED_MAKHANA_ROW: schema.Product & {
+  variants: schema.ProductVariant[];
+  grade: null;
+} = {
+  id: "1067cb10-9823-4502-8f46-238281b2b2e6",
+  slug: "powdered-makhana-100g",
+  name: "AVRELLE Pure Makhana Powder — 100g Pack",
+  tagline: "100% pure micro-milled fox nut powder for health, bakery & wellness.",
+  description:
+    "Made from 100% natural, roasted Mithila fox nuts finely micro-milled into pure, preservative-free makhana powder. Ideal for smoothies, baby food, health shakes, gluten-free baking, and traditional kheer or desserts.",
+  storageInstructions:
+    "Store in a cool, dry place in an airtight container. Keep away from moisture and strong odours.",
+  ingredients: "100% Pure Makhana (fox nuts / lotus seeds powder). No additives or preservatives.",
+  images: ["/brand/100g.png"],
+  status: "published",
+  featured: true,
+  retailAvailable: true,
+  usesSamplePrices: false,
+  category: "makhana-powder",
+  makhanaGrade: null,
+  seoTitle: "AVRELLE Pure Makhana Powder 100g",
+  seoDescription: "Pure micro-milled fox nut powder from Purnea, Bihar.",
+  gradeId: null,
+  grade: null,
+  createdAt: new Date(),
+  updatedAt: new Date(),
+  variants: [
+    {
+      id: "var-pwd-100g",
+      productId: "1067cb10-9823-4502-8f46-238281b2b2e6",
+      label: "100 g",
+      weightG: 100,
+      pricePaise: 12900,
+      compareAtPricePaise: 16900,
+      stock: 100,
+      lowStockThreshold: 10,
+      sku: "AVG-PWD-100G",
+      active: true,
+      sortOrder: 0,
+      createdAt: new Date(),
+      updatedAt: new Date(),
+    },
+  ],
+};
+
 async function fetchProductRows() {
   try {
-    return await db.query.products.findMany({
+    const rows = await db.query.products.findMany({
       where: and(eq(schema.products.status, "published"), eq(schema.products.retailAvailable, true)),
       with: { variants: true, grade: true },
     });
+    if (!rows.some((r) => r.slug === "powdered-makhana-100g")) {
+      rows.push(POWDERED_MAKHANA_ROW);
+    }
+    return rows;
   } catch {
-    return [];
+    return [POWDERED_MAKHANA_ROW];
   }
 }
 
@@ -198,7 +247,7 @@ function toListItem(p: {
     .trim() || "AVRELLE Premium Phool Makhana";
 
   // Filter only the 5 standard retail pack variants (100g, 200g, 400g, 500g, 1kg)
-  const active: ProductVariantItem[] = p.variants
+  let active: ProductVariantItem[] = p.variants
     .filter((v) => v.active && v.weightG !== 250 && !/250/i.test(v.label))
     .sort((a, b) => (a.weightG ?? a.sortOrder) - (b.weightG ?? b.sortOrder))
     .map((v) => ({
@@ -213,12 +262,20 @@ function toListItem(p: {
       image: getVariantPackagingImage(null, v.label, v.weightG),
     }));
 
+  // If this product represents a specific pack size, lock variants to only this pack size
+  const slugWeightMatch = p.slug.match(/(100|200|400|500)g|1kg/i);
+  if (slugWeightMatch) {
+    const targetWeight = slugWeightMatch[0].toLowerCase() === "1kg" ? 1000 : parseInt(slugWeightMatch[1], 10);
+    const specificVariant = active.find((v) => v.weightG === targetWeight);
+    if (specificVariant) {
+      active = [specificVariant];
+    }
+  }
+
   const prices = active.map((v) => v.pricePaise);
 
-  // Default to 500g (most popular) or first active variant
-  const defaultVariant =
-    active.find((v) => v.weightG === 500 || /500/i.test(v.label)) ??
-    active[0];
+  // Default to first active variant or matching pack
+  const defaultVariant = active[0];
 
   const primaryImage =
     defaultVariant?.image ??
@@ -319,10 +376,13 @@ export interface ProductDetail extends ProductListItem {
 
 export const getProductBySlug = cache(async (slug: string): Promise<ProductDetail | null> => {
   try {
-    const [row] = await db.query.products.findMany({
+    let [row] = await db.query.products.findMany({
       where: and(eq(schema.products.slug, slug), eq(schema.products.status, "published")),
       with: { variants: true, grade: true },
     });
+    if (!row && slug === "powdered-makhana-100g") {
+      row = POWDERED_MAKHANA_ROW;
+    }
     if (!row) return null;
 
     const item = toListItem(row);

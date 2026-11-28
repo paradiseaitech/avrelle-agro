@@ -11,19 +11,50 @@ import {
   Droplets, 
   Sprout, 
   ArrowRight,
-  FileText
+  FileText,
+  Building2,
+  Layers,
+  Sparkles
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Farmer Network & Sourcing — Bihar Agricultural Partnerships | AVRELLE AGRO",
+  title: "Integrated Farming & Direct Farmer Sourcing — Bihar Agricultural Network | AVRELLE AGRO",
   description:
-    "Discover AVRELLE AGRO's farmer partnerships, regional sourcing practices, transparent weighment, and sustainable wetland procurement across Purnia and Mithila, Bihar.",
+    "Discover AVRELLE AGRO's integrated farming model, 7 Farmer Producer Companies (FPCs) across all 7 Makhana-producing districts of Bihar, transparent digital weighment, and direct raw seed procurement.",
 };
+
+const SOURCING_HIGHLIGHTS = [
+  {
+    title: "Own Integrated Farming",
+    desc: "Direct commercial wetland operations cultivating authentic Makhana, testing agronomic practices, and ensuring captive raw material supply.",
+    icon: Sprout,
+  },
+  {
+    title: "7 FPC Network",
+    desc: "Long-term partnership network with seven organized Farmer Producer Companies coordinating harvest off-take directly with local growers.",
+    icon: Users,
+  },
+  {
+    title: "Coverage Across 7 Districts",
+    desc: "Active procurement presence across all seven Makhana-producing districts of Bihar to balance seasonal availability and ensure supply stability.",
+    icon: MapPin,
+  },
+  {
+    title: "Direct Raw Procurement",
+    desc: "Purchasing raw Guria seeds directly from pond harvesters and aggregators, eliminating multi-layered intermediaries.",
+    icon: HeartHandshake,
+  },
+  {
+    title: "Bihar-Origin Makhana",
+    desc: "Sourcing 100% of raw seeds from authentic Bihar wetland basins, celebrating traditional knowledge and GI-recognized terroir.",
+    icon: ShieldCheck,
+  },
+];
 
 const SOURCING_PRACTICES = [
   {
     title: "Transparent Digital Weighment",
-    desc: "Procurement centers utilize calibrated digital scales, eliminating archaic deduction practices and ensuring growers receive pay for every gram harvested.",
+    desc: "Procurement centers utilize calibrated digital scales, eliminating arbitrary deductions and ensuring growers receive fair payment for every gram harvested.",
     icon: Scale,
   },
   {
@@ -47,12 +78,12 @@ const PROCUREMENT_CORRIDORS = [
   {
     region: "Purnia & Kosi Basin",
     ecosystem: "Oxbow lakes, low-lying freshwater chaurs, and alluvial floodplains.",
-    significance: "Central aggregation hub ensuring minimal transit time between harvest and primary cleaning.",
+    significance: "Central processing and aggregation hub ensuring minimal transit time between harvest and facility intake.",
   },
   {
     region: "Katihar & Mahananda Delta",
     ecosystem: "Deep perennial wetlands with high organic sedimentation.",
-    significance: "Known for yielding robust, nutrient-dense black raw seed nuts (Gori).",
+    significance: "Renowned for yielding robust, nutrient-dense raw Guria seeds.",
   },
   {
     region: "Mithila Wetland Belt (Darbhanga & Madhubani)",
@@ -82,26 +113,26 @@ export default function FarmerNetworkPage() {
               <li aria-hidden="true">/</li>
               <li className="text-gold-700 font-medium">Company</li>
               <li aria-hidden="true">/</li>
-              <li className="font-medium text-charcoal-900">Farmer Network</li>
+              <li className="font-medium text-charcoal-900">Integrated Sourcing</li>
             </ol>
           </nav>
 
           <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-50 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-gold-800">
             <Users className="h-3.5 w-3.5 text-gold-600" />
-            Grower Partnerships · Ethical Sourcing · Wetland Stewardship
+            Own Integrated Farming &amp; 7 FPC Network · Bihar
           </div>
 
           <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
-            Growing Together
+            Integrated Farming &amp; Direct Farmer Sourcing
           </h1>
           <span className="ornament-line mt-3 block" aria-hidden="true" />
           <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
-            Working directly with 11,000+ farmers and 7 Farmer Producer Companies across Bihar to bring authentic, sustainably cultivated makhana from its place of origin.
+            Avrelle&apos;s raw material procurement is built on an integrated farming model, supported by its own farming operations and a network of seven Farmer Producer Companies (FPCs) spread across all seven Makhana-producing districts of Bihar.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#sourcing-practices" className="btn-gold shadow-sm">
-              Our Procurement Principles
+            <a href="#sourcing-highlights" className="btn-gold shadow-sm">
+              Explore Sourcing Model
             </a>
             <Link href="/origin" className="btn-outline">
               The Mithila Origin Story
@@ -114,20 +145,20 @@ export default function FarmerNetworkPage() {
       <section className="bg-ivory-50 py-16 sm:py-20 border-b border-beige-200">
         <div className="section-shell grid gap-12 lg:grid-cols-2 items-center">
           <div>
-            <p className="text-eyebrow">The Human Story</p>
-            <h2 className="mt-2 font-serif text-[30px] leading-tight text-forest-900 sm:text-[38px]">
-              Generations of Artisanal Wetland Mastery
+            <p className="text-eyebrow">The Sourcing Foundation</p>
+            <h2 className="mt-2 font-serif text-[30px] leading-tight text-forest-900 sm:text-[38px] font-bold">
+              Connecting Directly with Bihar&apos;s Farming Communities
             </h2>
             <span className="ornament-line mt-4 block" aria-hidden="true" />
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-ink-700">
               <p>
-                Makhana cultivation is unlike any terrestrial crop. For centuries, traditional harvesting communities in Bihar—predominantly the Mallah and Sahni clans—have stewarded shallow freshwater wetlands, navigating dense thorny leaves and diving several meters into cold, muddy pond beds to retrieve mature seed pods.
+                Through this sourcing network, we connect directly with farming communities and local producers to strengthen raw material procurement, improve supply-chain coordination and maintain a closer connection with Makhana&apos;s place of origin.
               </p>
               <p>
-                <strong>AVRELLE AGRO PVT LTD</strong> approaches regional sourcing with deep reverence for this heritage. Rather than acting as distant commodity traders, our procurement team works directly across primary aggregation centers in Purnia and contiguous growing belts.
+                For generations, traditional harvesting communities across North Bihar have stewarded shallow freshwater wetlands, navigating dense thorny leaves to retrieve mature Guria seeds from muddy pond beds.
               </p>
               <p>
-                By stabilizing demand, establishing year-round commercial off-take agreements, and guaranteeing transparent digital weighment, we create a reliable economic bridge between rural pond ecosystems and national/international markets.
+                <strong>AVRELLE AGRO PRODUCTS PRIVATE LIMITED</strong> reinforces this heritage by operating its own integrated farming operations while partnering with 7 Farmer Producer Companies across Bihar&apos;s producing districts. By providing transparent digital weighment, scientific moisture testing, and prompt direct settlement, we build a dependable economic bridge between rural wetlands and global markets.
               </p>
             </div>
 
@@ -140,7 +171,7 @@ export default function FarmerNetworkPage() {
                     Sourcing Transparency &amp; Grassroots Impact
                   </h4>
                   <p className="mt-1 text-[13px] text-muted-grey leading-relaxed">
-                    AVRELLE AGRO works with 11,000+ farmers across 3 primary clusters in Bihar (Darbhanga, Madhubani, and Purnea) through 7 Farmer Producer Companies, with over 70% women employed in decentralized grading and collection centers.
+                    Avrelle Agro coordinates with local producers across all 7 Makhana-producing districts of Bihar through its own farming operations and 7 Farmer Producer Companies, strengthening village-level processing and decentralized harvesting networks.
                   </p>
                 </div>
               </div>
@@ -150,7 +181,7 @@ export default function FarmerNetworkPage() {
           <div className="space-y-4">
             <div className="overflow-hidden rounded-2xl border border-beige-300 bg-white p-2 shadow-luxe-md">
               <img
-                src="/brand/makhana_hero_new.png"
+                src="/brand/growing_together.jpg"
                 alt="Wetland makhana cultivation, pond harvesting, and clay roasting"
                 width={700}
                 height={450}
@@ -166,19 +197,50 @@ export default function FarmerNetworkPage() {
                 Ecological Wetland Preservation
               </h4>
               <p className="mt-1.5 text-[13px] leading-relaxed text-ink-600">
-                Freshwater makhana ponds act as vital carbon sinks and natural bird sanctuaries. Because makhana grows naturally in wild and semi-wild marshlands, it requires minimal synthetic inputs, safeguarding groundwater purity across the Kosi basin.
+                Freshwater makhana ponds act as vital carbon sinks and natural bird sanctuaries. Because makhana grows naturally in wetland basins, it requires minimal synthetic inputs, safeguarding aquatic biodiversity and groundwater purity across Bihar.
               </p>
             </div>
           </div>
         </div>
       </section>
 
+      {/* Sourcing Model Highlights */}
+      <section id="sourcing-highlights" className="bg-white py-16 sm:py-20 border-b border-beige-200">
+        <div className="section-shell">
+          <div className="max-w-2xl mx-auto text-center">
+            <p className="text-eyebrow">Integrated Architecture</p>
+            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px] font-bold">
+              Five Pillars of Our Sourcing Network
+            </h2>
+            <p className="mt-3 text-[15px] text-ink-600">
+              How our integrated farming operations and 7 FPC network ensure consistent, authentic raw seed procurement.
+            </p>
+            <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
+          </div>
+
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {SOURCING_HIGHLIGHTS.map((h) => {
+              const Icon = h.icon;
+              return (
+                <div key={h.title} className="rounded-xl border border-beige-300 bg-ivory-50/70 p-6 shadow-xs">
+                  <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-forest-900/10 text-forest-900">
+                    <Icon className="h-5 w-5 text-gold-700" />
+                  </div>
+                  <h3 className="mt-4 font-serif text-[18px] font-bold text-forest-950">{h.title}</h3>
+                  <p className="mt-2 text-[13px] leading-relaxed text-ink-600">{h.desc}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* Sourcing Principles */}
-      <section id="sourcing-practices" className="bg-white py-16 sm:py-20 border-b border-beige-200">
+      <section id="sourcing-practices" className="bg-ivory-50 py-16 sm:py-20 border-b border-beige-200">
         <div className="section-shell">
           <div className="max-w-2xl mx-auto text-center">
             <p className="text-eyebrow">Fair Trade &amp; Integrity</p>
-            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px]">
+            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px] font-bold">
               Our Procurement Principles
             </h2>
             <p className="mt-3 text-[15px] text-ink-600">
@@ -191,7 +253,7 @@ export default function FarmerNetworkPage() {
             {SOURCING_PRACTICES.map((p) => {
               const Icon = p.icon;
               return (
-                <div key={p.title} className="rounded-xl border border-beige-200 bg-ivory-50/70 p-6">
+                <div key={p.title} className="rounded-xl border border-beige-200 bg-white p-6 shadow-xs">
                   <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-forest-900/10 text-forest-900">
                     <Icon className="h-5 w-5 text-forest-800" />
                   </div>
@@ -205,11 +267,11 @@ export default function FarmerNetworkPage() {
       </section>
 
       {/* Regional Procurement Corridors */}
-      <section className="bg-beige-100/40 py-16 sm:py-20 border-b border-beige-200">
+      <section className="bg-white py-16 sm:py-20 border-b border-beige-200">
         <div className="section-shell">
           <div className="max-w-2xl mx-auto text-center">
             <p className="text-eyebrow">Regional Sourcing</p>
-            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px]">
+            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px] font-bold">
               Key Procurement Corridors
             </h2>
             <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
@@ -217,7 +279,7 @@ export default function FarmerNetworkPage() {
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {PROCUREMENT_CORRIDORS.map((c) => (
-              <div key={c.region} className="rounded-xl border border-beige-300 bg-white p-6 shadow-sm">
+              <div key={c.region} className="rounded-xl border border-beige-300 bg-ivory-50/60 p-6 shadow-sm">
                 <div className="flex items-center gap-2">
                   <MapPin className="h-4 w-4 text-gold-700" />
                   <h3 className="font-serif text-[18px] font-semibold text-forest-900">{c.region}</h3>
@@ -256,4 +318,3 @@ export default function FarmerNetworkPage() {
     </>
   );
 }
-

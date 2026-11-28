@@ -64,9 +64,6 @@ export default async function HomePage() {
       {/* Section 8: Bulk Supply & Exports (From Bihar to the World) */}
       <BulkExportSection />
 
-      {/* Retail Packs Direct Purchase (100g to 1kg with COD & Instant Cart) */}
-      <PackSizeShowcase products={featured} />
-
       {/* Section 9: Final CTA */}
       <FinalCTASection />
 

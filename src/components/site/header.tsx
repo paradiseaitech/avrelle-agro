@@ -25,21 +25,12 @@ export async function SiteHeader() {
               aria-label="AVRELLE AGRO PVT LTD home"
             >
               <img
-                src="/brand/logo-mark.svg"
-                alt=""
-                width={36}
-                height={36}
-                className="h-8 w-8 sm:h-10 sm:w-10 shrink-0 object-contain transition-transform group-hover:scale-105"
-                aria-hidden="true"
+                src="/brand/logo.jpeg"
+                alt="AVRELLE AGRO"
+                width={120}
+                height={48}
+                className="h-9 sm:h-11 w-auto shrink-0 object-contain transition-transform group-hover:scale-105"
               />
-              <span className="flex flex-col leading-none min-w-0">
-                <span className="font-serif text-[15px] xs:text-[17px] sm:text-[19px] lg:text-[20px] font-bold tracking-[0.08em] xs:tracking-[0.12em] text-charcoal-900 truncate">
-                  AVRELLE AGRO
-                </span>
-                <span className="text-[9px] uppercase tracking-[0.18em] font-semibold text-gold-700 mt-1 hidden sm:inline-block">
-                  Mithila Makhana · Purnia
-                </span>
-              </span>
             </Link>
           </div>
 

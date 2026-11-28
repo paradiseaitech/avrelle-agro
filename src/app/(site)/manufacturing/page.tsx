@@ -3,7 +3,6 @@ import Link from "next/link";
 import { 
   Factory, 
   Layers, 
-  Cpu, 
   ShieldCheck, 
   CheckCircle2, 
   ArrowRight, 
@@ -13,118 +12,179 @@ import {
   Scale, 
   Flame, 
   Filter,
-  FileCheck2
+  FileCheck2,
+  Sparkles,
+  SearchCheck,
+  PackageCheck,
+  Sun,
+  Droplets,
+  Wind
 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Manufacturing & Processing Facility — Purnia, Bihar | AVRELLE AGRO",
   description:
-    "Explore AVRELLE AGRO's makhana processing facility in Purnia, Bihar. Discover our 10-stage processing journey, sortex grading, roasting lines, hygienic packaging, and cold-dry storage.",
+    "Explore AVRELLE AGRO's makhana processing facility in Purnia, Bihar. Discover our two-phase processing journey: traditional manual primary popping, modern mechanical cleaning, colour sorting, cold room storage, and hygienic packaging.",
 };
 
-const PROCESSING_STAGES = [
+// Phase 1: Traditional Manual Primary Processing (7 Steps)
+const TRADITIONAL_STAGES = [
   {
     step: "01",
-    title: "Raw Material Procurement",
-    subtitle: "Purnia & Kosi Wetland Aggregation",
+    title: "Raw Seed Collection & Initial Cleaning",
+    subtitle: "Procurement Network Intake",
     description:
-      "Raw sun-dried and popped makhana is procured directly through our regional farmer and aggregator network across North Bihar, immediately cataloged by batch code and moisture profile.",
+      "Raw Makhana seeds (Guria) are collected through our integrated farming operations and FPC procurement network. Initial cleaning removes visible mud, plant residues, and foreign materials from pond gathering.",
+    icon: Filter,
+  },
+  {
+    step: "02",
+    title: "Drying & Seed Preparation",
+    subtitle: "Controlled Natural Conditioning",
+    description:
+      "Cleaned raw seeds undergo open-air sun drying and moisture stabilization to prepare the hard outer seed coat for uniform thermal conductivity.",
+    icon: Sun,
+  },
+  {
+    step: "03",
+    title: "Seed Size Grading",
+    subtitle: "Raw Seed Sizing",
+    description:
+      "Raw seeds are mechanically and manually sifted into uniform size categories, ensuring consistent heat absorption and even expansion during subsequent roasting.",
+    icon: Layers,
+  },
+  {
+    step: "04",
+    title: "Pre-Heating",
+    subtitle: "Traditional Thermal Conditioning",
+    description:
+      "Graded raw seeds undergo controlled pre-heating in cast-iron pans as part of the time-honoured artisanal method to loosen the internal kernel.",
+    icon: Flame,
+  },
+  {
+    step: "05",
+    title: "Tempering",
+    subtitle: "Kernel Conditioning Period",
+    description:
+      "Pre-heated seeds are stored in baskets and rested for a precise tempering duration, allowing moisture equilibrium to prepare kernels for rapid expansion.",
+    icon: Thermometer,
+  },
+  {
+    step: "06",
+    title: "Traditional Roasting & Popping",
+    subtitle: "Skilled Artisanal Popping",
+    description:
+      "Conditioned seeds undergo high-heat roasting followed by immediate manual striking. Skilled traditional artisans use wooden mallets to pop the hard outer shell and release expanded white Makhana.",
+    icon: Sparkles,
+  },
+  {
+    step: "07",
+    title: "Polishing & Shell Separation",
+    subtitle: "Primary Cleaning & De-husking",
+    description:
+      "Popped Makhana is rubbed and sieved to separate the expanded kernel from outer shell fragments, black husks, and loose surface particles before mechanical facility intake.",
+    icon: ShieldCheck,
+  },
+];
+
+// Phase 2: Modern Mechanical Processing & Quality Control (8 Steps)
+const MECHANICAL_STAGES = [
+  {
+    step: "01",
+    title: "Mechanical Intake & Preliminary Inspection",
+    subtitle: "Facility Intake & Moisture Audit",
+    description:
+      "Popped Makhana arrives at our centralized Purnia facility for automated hopper intake, digital moisture profiling, and preliminary batch validation.",
     icon: Factory,
   },
   {
     step: "02",
-    title: "Initial Inspection & Moisture Screening",
-    subtitle: "Laboratory Benchmarking",
+    title: "Dust & Foreign Material Removal",
+    subtitle: "Aspiration & Density Cleaning",
     description:
-      "Incoming batches undergo digital moisture testing (targeted below 10%), visual screening for raw shell remnants, and foreign-matter density auditing before admission into the facility.",
+      "High-efficiency pneumatic aspirators and vibrating screens remove microscopic dust, loose shell fragments, unpopped hard seeds, and visible organic impurities including insects or insect-related matter.",
     icon: Filter,
   },
   {
     step: "03",
-    title: "Cleaning, De-stoning & Dust Aspiration",
-    subtitle: "Pneumatic Screening",
+    title: "Preliminary Size Separation",
+    subtitle: "Screen Classification",
     description:
-      "Nuts pass through gentle pneumatic air aspirators and vibrating de-stoners to remove microscopic field dust, loose seed coats, and burnt carbon flakes from the primary popping phase.",
-    icon: Filter,
-  },
-  {
-    step: "04",
-    title: "Multi-Deck Grading & Size Segregation",
-    subtitle: "Mechanical Suta Calibration",
-    description:
-      "Continuous vibrating multi-deck circular screens separate the nuts into calibrated millimeter size tiers: 3 Suta (~11–13 mm), 4 Suta (~14–16 mm), 5 Suta (~17–19 mm), and 6+ Suta (~20–24 mm).",
+      "Initial screening separates oversized and undersized popped nuts to balance product flow and optimize downstream multi-deck grading lines.",
     icon: Layers,
   },
   {
-    step: "05",
-    title: "Controlled Roasting & Moisture Reduction",
-    subtitle: "Hot-Air Convection Drying",
+    step: "04",
+    title: "Multi-Stage Mechanical Grading",
+    subtitle: "Precision Suta Segregation",
     description:
-      "Where designated for roasted products, calibrated hot-air rotary convection brings core nut moisture down to below 3.0%, transforming internal starch into a crisp, shelf-stable texture.",
-    icon: Flame,
-  },
-  {
-    step: "06",
-    title: "Seasoning & Enrobing (When Applicable)",
-    subtitle: "Clean-Label Flavour Infusion",
-    description:
-      "For value-added retail snack lines, roasted nuts pass through automated rotating tumble drums for micro-fine oil misting and natural spice/herb application without artificial binding agents.",
-    icon: Cpu,
-  },
-  {
-    step: "07",
-    title: "Optical & Manual Quality Inspection",
-    subtitle: "Visual Defect Rejection",
-    description:
-      "Nuts flow across illuminated white inspection conveyors where trained quality personnel and optical sensors eliminate broken nuts, burnt spots, and undersized fragments.",
-    icon: ShieldCheck,
-  },
-  {
-    step: "08",
-    title: "Automated Weighing & Nitrogen Packaging",
-    subtitle: "Moisture & Oxidation Barrier",
-    description:
-      "Computerized multi-head weighers portion the exact net weight. Consumer retail pouches receive food-grade nitrogen flushing; bulk bags receive 100-micron LDPE liners before machine stitching.",
+      "Continuous vibrating circular multi-deck screens segregate finished popped Makhana into precise commercial size grades: 4 Suta (~14–16 mm), 5 Suta (~17–19 mm), 6 Suta (~20–22 mm), and 6+ Jumbo Suta (~22–24+ mm).",
     icon: Scale,
   },
   {
-    step: "09",
-    title: "Finished-Product Controlled Warehousing",
-    subtitle: "Palletized Climate Storage",
+    step: "05",
+    title: "Product Quality Inspection",
+    subtitle: "Comprehensive Quality Evaluation",
     description:
-      "Packed cartons and bulk PP bags are stacked on heavy-duty plastic dunnage pallets away from floors and walls in a dry, ventilated, pest-managed warehouse environment.",
+      "Continuous batch audits evaluate size uniformity, kernel integrity, moisture retention, expansion quality, and physical appearance across illuminated inspection conveyors.",
+    icon: SearchCheck,
+  },
+  {
+    step: "06",
+    title: "Mechanical Colour Sorting",
+    subtitle: "High-Resolution Colour Sorter Line",
+    description:
+      "High-speed digital Colour Sorter machinery inspects every individual popped nut, instantly ejecting discoloured, spotty, burnt, or yellowed kernels to guarantee pure white uniformity.",
+    icon: Sparkles,
+  },
+  {
+    step: "07",
+    title: "Cold Room Processing & Controlled Storage",
+    subtitle: "Temperature & Humidity Controlled Bays",
+    description:
+      "Directly following colour sorting, sorted Makhana is staged in climate-controlled cold rooms with regulated temperature and relative humidity to lock in crispness and prevent moisture re-absorption.",
     icon: Thermometer,
   },
   {
-    step: "10",
-    title: "Domestic Dispatch & Container Export",
-    subtitle: "Ex-Factory Freight Execution",
+    step: "08",
+    title: "Final Inspection & Hygienic Packaging",
+    subtitle: "Nitrogen Flush & Sealed Barrier Protection",
     description:
-      "Consignments are loaded directly into domestic freight trucks or 20ft/40ft ocean shipping containers bound for Kolkata / Haldia ports with complete phytosanitary and transit documentation.",
-    icon: Truck,
+      "Final batch verification precedes automated weighing into food-grade retail nitrogen-flushed barrier pouches or 100-micron LDPE-lined moisture-sealed bulk PP bags with minimal manual contact.",
+    icon: PackageCheck,
   },
 ];
 
-const INFRASTRUCTURE_PILLARS = [
+const HYGIENE_PILLARS = [
   {
-    title: "Multi-Deck Mechanical Grading Lines",
+    title: "Minimal Manual Handling",
     description:
-      "Vibratory and rotary sizing screen assemblies engineered to segregate fragile puffed fox nuts without crushing or surface abrasion.",
+      "Automated conveyors, mechanical elevators, and hopper feeds minimize direct human touch throughout cleaning, grading, colour sorting, and packaging.",
   },
   {
-    title: "Cleanroom Packaging Bays",
+    title: "Food-Grade SS304 Surfaces",
     description:
-      "Enclosed secondary packaging areas featuring positive air pressure, HEPA filtration considerations, and strict hairnet/apron protocols.",
+      "All product-contact chutes, vibratory decks, sorting trays, and bagging funnels are constructed from certified food-grade stainless steel (SS304).",
   },
   {
-    title: "Automated Nitrogen-Flush Form-Fill-Seal",
+    title: "Cleanroom Secondary Packaging",
     description:
-      "High-speed vertical form-fill-seal (VFFS) systems that replace atmospheric oxygen with inert nitrogen to prevent rancidity and maintain crunch for 9–12 months.",
+      "Dedicated packaging bays maintain positive pressure, air filtration, and strict PPE protocols (mandatory hairnets, cleanroom aprons, and sanitized gloves).",
   },
   {
-    title: "Palletized Sanitary Warehousing",
+    title: "Aspiration & Foreign Matter Elimination",
     description:
-      "Engineered concrete flooring with epoxy coating, elevated plastic pallets, rodent-proof perimeters, and continuous digital relative-humidity monitoring.",
+      "Multi-cyclone dust collectors and de-stoners extract fine atmospheric particles, shell fragments, and any organic contaminants before packaging.",
+  },
+  {
+    title: "Moisture-Controlled Storage",
+    description:
+      "Palletized dunnage platforms keep bagged goods elevated from floors and perimeter walls, protected in dry, pest-managed, climate-monitored warehouse bays.",
+  },
+  {
+    title: "Batch Sanitation & Lot Traceability",
+    description:
+      "Scheduled sanitation cycles for all grading screens and equipment, coupled with batch-coded traceability linking finished packs to harvest clusters.",
   },
 ];
 
@@ -154,43 +214,43 @@ export default function ManufacturingPage() {
           </div>
 
           <h1 className="mt-4 max-w-3xl font-serif text-[34px] leading-tight text-charcoal-900 sm:text-[46px] font-bold">
-            Crafted with Care
+            From Traditional Craft to Modern Processing
           </h1>
           <span className="ornament-line mt-3 block" aria-hidden="true" />
           <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-muted-grey">
-            Operating a modern 5-acre makhana processing facility in Purnia, Bihar with 500 MT storage and 10 MT/day processing capacity, converting raw wetland harvests into calibrated, moisture-controlled consignments.
+            Rooted in Bihar&apos;s traditional Makhana-processing practices, our process combines skilled manual operations with modern mechanical cleaning, grading, colour sorting, and quality-control methods to deliver carefully processed Makhana.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#process-journey" className="btn-gold shadow-sm">
-              View 10-Stage Process Journey
+            <a href="#traditional-processing" className="btn-gold shadow-sm">
+              Phase 1: Traditional Manual Processing
             </a>
-            <Link href="/quality-assurance" className="btn-outline">
-              Food Safety &amp; Quality Protocols
-            </Link>
+            <a href="#mechanical-processing" className="btn-outline">
+              Phase 2: Mechanical Processing &amp; Cold Storage
+            </a>
           </div>
         </div>
       </div>
 
-      {/* Facility Overview & Technical Transparency */}
+      {/* Facility Architecture & Integrated Sourcing Overview */}
       <section className="bg-ivory-50 py-16 sm:py-20 border-b border-beige-200">
         <div className="section-shell grid gap-12 lg:grid-cols-2 items-center">
           <div>
             <p className="text-eyebrow">Facility Architecture</p>
             <h2 className="mt-2 font-serif text-[30px] leading-tight text-forest-900 sm:text-[38px]">
-              Processing Infrastructure Located at the Agricultural Epicenter
+              Processing Infrastructure at Bihar&apos;s Makhana Epicenter
             </h2>
             <span className="ornament-line mt-4 block" aria-hidden="true" />
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-ink-700">
               <p>
-                Unlike urban packaging units that receive makhana weeks after transit through multiple middlemen, <strong>AVRELLE AGRO PVT LTD</strong> is situated directly in Purnia, Bihar. Being at the primary aggregation point allows us to process freshly popped nuts when their natural aroma, moisture stability, and puffiness are at their peak.
+                Unlike urban packaging units that receive makhana weeks after transit through multiple middlemen, <strong>AVRELLE AGRO PRODUCTS PRIVATE LIMITED</strong> operates directly in Purnia, Bihar. Being at the primary aggregation hub allows us to coordinate raw seed procurement through our integrated farming operations and 7 Farmer Producer Companies across Bihar.
               </p>
               <p>
-                Our facility is systematically zoned into raw seed staging, mechanical sortex separation, processing/roasting bays, climate-controlled packaging cleanrooms, and finished-goods bonded warehousing to eliminate cross-contamination and guarantee food-grade handling throughout.
+                Our facility is systematically zoned into raw seed staging, mechanical cleaning bays, multi-deck vibratory grading lines, high-precision Colour Sorter systems, cold-room climate-controlled storage, and hygienic secondary packaging cleanrooms to guarantee food-grade handling throughout.
               </p>
             </div>
 
-            {/* Technical Verification Notice Placeholder */}
+            {/* Technical Verification Notice */}
             <div className="mt-8 rounded-xl border border-gold-500/30 bg-gold-50/60 p-5">
               <div className="flex items-start gap-3">
                 <FileCheck2 className="h-5 w-5 text-gold-700 shrink-0 mt-0.5" />
@@ -216,7 +276,7 @@ export default function ManufacturingPage() {
                 className="w-full rounded-xl object-cover"
               />
               <p className="mt-2.5 text-center text-[12px] text-ink-500">
-                Purnia processing facility: raw sorting, mechanical sizing, and nitrogen packaging.
+                Purnia processing facility: mechanical cleaning, colour sorting, and hygienic packaging.
               </p>
             </div>
 
@@ -224,45 +284,47 @@ export default function ManufacturingPage() {
               <div className="rounded-xl border border-beige-200 bg-white p-4">
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-gold-700">Food Safety</span>
                 <p className="mt-1 font-serif text-[18px] font-bold text-forest-900">Food Grade SS304</p>
-                <p className="text-[11.5px] text-ink-500">Sanitary contact equipment</p>
+                <p className="text-[11.5px] text-ink-500">Sanitary contact surfaces</p>
               </div>
               <div className="rounded-xl border border-beige-200 bg-white p-4">
-                <span className="text-[11px] font-semibold uppercase tracking-wider text-gold-700">Packaging</span>
-                <p className="mt-1 font-serif text-[18px] font-bold text-forest-900">Nitrogen Flushed</p>
-                <p className="text-[11.5px] text-ink-500">Moisture barrier sealing</p>
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-gold-700">Storage</span>
+                <p className="mt-1 font-serif text-[18px] font-bold text-forest-900">Cold Room Bays</p>
+                <p className="text-[11.5px] text-ink-500">Controlled temperature &amp; RH</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 10-Step Process Journey */}
-      <section id="process-journey" className="bg-white py-16 sm:py-24 border-b border-beige-200">
+      {/* PHASE 1: Traditional Manual Primary Processing */}
+      <section id="traditional-processing" className="bg-white py-16 sm:py-24 border-b border-beige-200">
         <div className="section-shell">
-          <div className="max-w-2xl mx-auto text-center">
-            <p className="text-eyebrow">End-to-End Workflow</p>
-            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[38px]">
-              The 10-Stage Makhana Processing Journey
+          <div className="max-w-3xl mx-auto text-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-50/70 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-gold-800">
+              Phase 1 · Primary Transformation
+            </div>
+            <h2 className="mt-3 font-serif text-[28px] text-forest-900 sm:text-[38px] font-bold">
+              Traditional Manual Primary Processing
             </h2>
-            <p className="mt-3 text-[15px] text-ink-600">
-              Each batch is tracked through ten precise quality and processing checkpoints before domestic dispatch or global container loading.
+            <p className="mt-3 text-[15px] leading-relaxed text-ink-600">
+              Conducted by skilled artisans with generations of wetland heritage, converting raw Guria seeds from Bihar&apos;s ponds into naturally expanded popped Makhana before mechanical intake.
             </p>
             <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
           </div>
 
-          <div className="mt-14 grid gap-6 md:grid-cols-2">
-            {PROCESSING_STAGES.map((st) => {
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {TRADITIONAL_STAGES.map((st) => {
               const Icon = st.icon;
               return (
                 <div
                   key={st.step}
-                  className="relative rounded-2xl border border-beige-200 bg-ivory-50/60 p-7 transition-all hover:border-gold-500/50 hover:shadow-md"
+                  className="relative rounded-2xl border border-beige-200 bg-ivory-50/60 p-6 transition-all hover:border-gold-500/50 hover:shadow-md"
                 >
                   <div className="flex items-start justify-between gap-4">
-                    <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-forest-900 text-gold-400 shrink-0">
-                      <Icon className="h-6 w-6" />
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-forest-900 text-gold-400 shrink-0">
+                      <Icon className="h-5 w-5" />
                     </div>
-                    <span className="font-serif text-[28px] font-bold text-gold-500/40">
+                    <span className="font-serif text-[26px] font-bold text-gold-500/40">
                       {st.step}
                     </span>
                   </div>
@@ -270,10 +332,10 @@ export default function ManufacturingPage() {
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-gold-800">
                       {st.subtitle}
                     </span>
-                    <h3 className="font-serif text-[20px] font-semibold text-forest-900 mt-0.5">
+                    <h3 className="font-serif text-[18px] font-semibold text-forest-900 mt-0.5">
                       {st.title}
                     </h3>
-                    <p className="mt-2.5 text-[14px] leading-relaxed text-ink-700">
+                    <p className="mt-2 text-[13.5px] leading-relaxed text-ink-700">
                       {st.description}
                     </p>
                   </div>
@@ -284,20 +346,73 @@ export default function ManufacturingPage() {
         </div>
       </section>
 
-      {/* Machinery & Infrastructure Pillars */}
-      <section className="bg-beige-100/40 py-16 sm:py-20 border-b border-beige-200">
+      {/* PHASE 2: Modern Mechanical Processing & Quality Control */}
+      <section id="mechanical-processing" className="bg-ivory-50 py-16 sm:py-24 border-b border-beige-200">
         <div className="section-shell">
-          <div className="max-w-2xl mx-auto text-center">
-            <p className="text-eyebrow">Equipment &amp; Standards</p>
-            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px]">
-              Infrastructure Built for Consistency
+          <div className="max-w-3xl mx-auto text-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-forest-900/20 bg-forest-900/5 px-3.5 py-1 text-[11px] font-bold uppercase tracking-wider text-forest-900">
+              Phase 2 · Mechanical Precision &amp; Quality Control
+            </div>
+            <h2 className="mt-3 font-serif text-[28px] text-forest-900 sm:text-[38px] font-bold">
+              Mechanical Processing, Cleaning &amp; Precision Grading
             </h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink-600">
+              Skilled primary popping is followed by mechanical dust extraction, multi-deck grading, Colour Sorter inspection, cold-room conditioning, and automated packaging.
+            </p>
             <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {INFRASTRUCTURE_PILLARS.map((p) => (
-              <div key={p.title} className="rounded-xl border border-beige-300 bg-white p-6">
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {MECHANICAL_STAGES.map((st) => {
+              const Icon = st.icon;
+              return (
+                <div
+                  key={st.step}
+                  className="relative rounded-2xl border border-beige-200 bg-white p-6 transition-all hover:border-gold-500/50 hover:shadow-md"
+                >
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-gold-600 text-white shrink-0">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <span className="font-serif text-[26px] font-bold text-forest-900/20">
+                      {st.step}
+                    </span>
+                  </div>
+                  <div className="mt-4">
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-gold-700">
+                      {st.subtitle}
+                    </span>
+                    <h3 className="font-serif text-[17px] font-semibold text-forest-900 mt-0.5">
+                      {st.title}
+                    </h3>
+                    <p className="mt-2 text-[13px] leading-relaxed text-ink-700">
+                      {st.description}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Hygiene-Focused Processing with Minimal Manual Handling */}
+      <section className="bg-white py-16 sm:py-20 border-b border-beige-200">
+        <div className="section-shell">
+          <div className="max-w-2xl mx-auto text-center">
+            <p className="text-eyebrow">Hygiene &amp; Safety Protocols</p>
+            <h2 className="mt-2 font-serif text-[30px] text-forest-900 sm:text-[36px] font-bold">
+              Hygiene-Focused Processing with Minimal Manual Handling
+            </h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink-600">
+              Maintaining strict food-grade cleanliness through reduced manual contact, sanitary contact metallurgy, and multi-tier foreign material screening.
+            </p>
+            <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
+          </div>
+
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {HYGIENE_PILLARS.map((p) => (
+              <div key={p.title} className="rounded-xl border border-beige-300 bg-ivory-50/70 p-6">
                 <CheckCircle2 className="h-6 w-6 text-forest-700" />
                 <h3 className="mt-3 font-serif text-[17px] font-semibold text-forest-900">
                   {p.title}
@@ -338,4 +453,3 @@ export default function ManufacturingPage() {
     </>
   );
 }
-

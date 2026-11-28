@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ShieldCheck, Factory, Gauge, Sparkles, ArrowRight } from "lucide-react";
+import { ShieldCheck, Flame, Layers, Thermometer, ArrowRight, CheckCircle2, Sparkles, Filter, PackageCheck } from "lucide-react";
 
 interface QualityStep {
   title: string;
@@ -10,29 +10,38 @@ interface QualityStep {
 
 const QUALITY_CARDS: QualityStep[] = [
   {
-    title: "Raw Seed Grading",
-    description: "Inspection of Guria seeds for moisture, size distribution, and density.",
-    metric: "Intake Density",
-    icon: Gauge,
+    title: "Raw Material Inspection",
+    description: "Inspection of procured raw seeds and preliminary cleaning to remove visible impurities.",
+    metric: "Intake Screening",
+    icon: Filter,
   },
   {
-    title: "Hygienic Processing",
-    description: "Food-grade stainless steel surfaces with zero chemical bleaching agents.",
-    metric: "SS304 Sanitary",
-    icon: Factory,
+    title: "Traditional Processing",
+    description: "Careful seed preparation, pre-heating, tempering, roasting and popping by skilled artisans.",
+    metric: "Primary Popping",
+    icon: Flame,
   },
   {
-    title: "Precision Sorting",
-    description: "Multi-stage optical defect elimination and calibrated suta mesh classification.",
-    metric: "Sortex Sizing",
-    icon: Sparkles,
+    title: "Mechanical Cleaning & Grading",
+    description: "Multi-stage cleaning, dust and foreign-material removal, size separation and colour sorting.",
+    metric: "Colour Sorter",
+    icon: Layers,
   },
   {
-    title: "Moisture & Packaging Checks",
-    description: "Controlled sub-3% moisture testing with barrier nitrogen-flushed sealing.",
-    metric: "Sub-3% Moisture",
-    icon: ShieldCheck,
+    title: "Controlled Storage & Packaging",
+    description: "Appropriate cold-room storage, final quality inspection, and hygienic packaging practices.",
+    metric: "Cold Room Stored",
+    icon: Thermometer,
   },
+];
+
+const HYGIENE_PILLARS = [
+  "Minimal Unnecessary Manual Handling",
+  "Hygienic Processing Environment",
+  "Mechanical Cleaning & Sorting",
+  "Controlled Product Handling",
+  "Food-Grade Packaging",
+  "Quality Checks at Multiple Stages",
 ];
 
 export function QualityAssuranceSection() {
@@ -41,18 +50,18 @@ export function QualityAssuranceSection() {
       <div className="section-shell">
         
         {/* Section Header */}
-        <div className="max-w-2xl mx-auto text-center">
-          <p className="text-eyebrow">Zero Compromise</p>
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="text-eyebrow">Quality Protocol &amp; Hygiene Standards</p>
           <h2 className="mt-2 font-serif text-[28px] sm:text-[36px] lg:text-[40px] font-bold text-charcoal-900 tracking-tight">
             Quality at Every Step
           </h2>
           <span className="ornament-line mt-3 block mx-auto" aria-hidden="true" />
-          <p className="mt-4 text-[15px] sm:text-[16px] text-muted-grey">
-            Rigorous food safety protocols and precision mechanical grading protect every bag we pack.
+          <p className="mt-4 text-[15.5px] sm:text-[17px] text-muted-grey leading-relaxed">
+            From raw seed inspection through traditional popping, modern mechanical grading, and cold-room storage, quality checks are built into every phase of our operations.
           </p>
         </div>
 
-        {/* 4 Feature Cards */}
+        {/* 4 Revised Feature Cards */}
         <div className="mt-12 sm:mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {QUALITY_CARDS.map((card, idx) => {
             const Icon = card.icon;
@@ -71,7 +80,7 @@ export function QualityAssuranceSection() {
                     </span>
                   </div>
 
-                  <h3 className="mt-4 font-serif text-[18px] font-bold text-charcoal-900">
+                  <h3 className="mt-4 font-serif text-[18px] font-bold text-charcoal-900 leading-snug">
                     {card.title}
                   </h3>
                   <p className="mt-2 text-[13px] leading-relaxed text-muted-grey">
@@ -80,12 +89,38 @@ export function QualityAssuranceSection() {
                 </div>
 
                 <div className="mt-5 pt-3 border-t border-beige-100 flex items-center justify-between text-[11.5px]">
-                  <span className="text-muted-grey">Benchmark:</span>
+                  <span className="text-muted-grey">Focus:</span>
                   <span className="font-semibold text-charcoal-900">{card.metric}</span>
                 </div>
               </div>
             );
           })}
+        </div>
+
+        {/* Hygiene-Focused Processing with Minimal Manual Handling Banner */}
+        <div className="mt-12 sm:mt-14 rounded-2xl border border-beige-300 bg-white p-6 sm:p-8 shadow-xs">
+          <div className="max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full border border-sage-300 bg-sage-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-sage-800">
+              <ShieldCheck className="h-3.5 w-3.5 text-sage-600" />
+              <span>Hygiene Standards</span>
+            </div>
+
+            <h3 className="mt-3 font-serif text-[22px] sm:text-[26px] font-bold text-charcoal-900">
+              Hygiene-Focused Processing with Minimal Manual Handling
+            </h3>
+            <p className="mt-2.5 text-[14.5px] sm:text-[15.5px] text-charcoal-800 leading-relaxed font-normal">
+              Our processing approach combines mechanical cleaning, grading and sorting with controlled handling practices to minimise unnecessary human contact with the product. From preliminary cleaning to final packaging, hygiene and careful material handling remain important considerations at every stage.
+            </p>
+
+            <div className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-[12px] text-charcoal-900 font-medium">
+              {HYGIENE_PILLARS.map((p) => (
+                <div key={p} className="flex items-center gap-2 rounded-lg bg-ivory-50 p-2.5 border border-beige-200">
+                  <CheckCircle2 className="h-3.5 w-3.5 text-gold-600 shrink-0" />
+                  <span>{p}</span>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
 
         {/* Link to Detailed Quality Assurance Page */}
@@ -94,7 +129,7 @@ export function QualityAssuranceSection() {
             href="/quality-assurance"
             className="btn-gold inline-flex items-center gap-2 !py-3 !px-7 !text-[13px] shadow-sm hover:shadow"
           >
-            <span>Explore Our Full 5-Stage Quality Protocol</span>
+            <span>Explore Full Quality Assurance Protocols</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

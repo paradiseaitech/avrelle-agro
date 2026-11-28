@@ -130,7 +130,7 @@ export default async function AboutPage() {
                 title: companyHistory?.growthHeadline || "Modern Mechanical & Hygienic Standards",
                 text:
                   companyHistory?.growthText ||
-                  "Investing in Purnea's post-harvest infrastructure, we established modern Sortex optical grading lines, controlled thermal roasting ovens, and food-grade barrier packaging facilities, adhering to strict food safety benchmarks.",
+                  "Investing in Purnea's post-harvest infrastructure, we established modern mechanical grading and Colour Sorting lines, controlled thermal roasting ovens, and food-grade barrier packaging facilities, adhering to strict food safety benchmarks.",
                 takeaway: "Sub-3% roasted moisture and multi-stage calibrated sizing.",
               },
               {
