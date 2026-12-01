@@ -249,7 +249,7 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      {/* Corporate Summary & Contact Callout */}
+      {/* Corporate Summary & Verified Registrations Callout */}
       <section className="py-16 sm:py-20">
         <div className="section-shell">
           <div className="rounded-3xl border border-beige-300 bg-white p-8 sm:p-12 text-center max-w-4xl mx-auto shadow-xs">
@@ -259,9 +259,57 @@ export default async function AboutPage() {
             <p className="mt-3 text-[15px] text-muted-grey max-w-2xl mx-auto leading-relaxed">
               We welcome enquiries from wholesale distributors, private label food brands, international importers, and retail institutional buyers.
             </p>
+
+            {/* Verified Corporate & Statutory Registrations Strip */}
+            <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-left">
+              {[
+                {
+                  label: "Certificate of Incorporation",
+                  code: "CIN: U01100BR2018PTC038383",
+                  href: "/CERTIFICATE_OF_INCORPORATION.PDF",
+                },
+                {
+                  label: "GST Registration",
+                  code: "GSTIN: 10AAQCA9895A1ZK",
+                  href: "/Avrelle_agro_gst_certificate.pdf",
+                },
+                {
+                  label: "MSME Registration",
+                  code: "UAM: BR20A0032961",
+                  href: "/MSME_CERTIFICATE.pdf",
+                },
+                {
+                  label: "DPIIT Recognition",
+                  code: "Cert: DIPP44906",
+                  href: "/Certificate_Of_Recognition.pdf",
+                },
+              ].map((doc) => (
+                <a
+                  key={doc.label}
+                  href={doc.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl border border-beige-200 bg-ivory-50/70 p-3.5 transition-all hover:border-gold-500 hover:bg-white shadow-2xs"
+                >
+                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-gold-700 block">
+                    {doc.label}
+                  </span>
+                  <span className="mt-1 font-mono text-[11.5px] font-semibold text-charcoal-900 block break-all">
+                    {doc.code}
+                  </span>
+                  <span className="mt-1.5 inline-block text-[11px] font-semibold text-gold-800 underline underline-offset-2">
+                    View Certificate PDF &rarr;
+                  </span>
+                </a>
+              ))}
+            </div>
+
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link href="/bulk-supply" className="btn-gold">
                 Submit Wholesale Enquiry
+              </Link>
+              <Link href="/certifications" className="btn-outline">
+                All Certifications &amp; Documents
               </Link>
               <Link href="/contact" className="btn-outline">
                 Contact Corporate Office

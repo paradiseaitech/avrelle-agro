@@ -245,6 +245,74 @@ export default async function BulkSupplyPage() {
               </p>
             </div>
           </div>
+
+          {/* Vendor Onboarding Documents Strip */}
+          <div className="mt-8 rounded-2xl border border-beige-300 bg-white p-6 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-beige-200 pb-4">
+              <div>
+                <span className="text-[10.5px] font-bold uppercase tracking-wider text-gold-700 block">
+                  B2B Vendor Verification
+                </span>
+                <h4 className="font-serif text-[18px] font-bold text-forest-900">
+                  Statutory Compliance Documents (Direct Download)
+                </h4>
+              </div>
+              <Link href="/certifications" className="text-[12px] font-semibold text-gold-800 hover:underline">
+                View All Certifications &rarr;
+              </Link>
+            </div>
+
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-[12px]">
+              <a
+                href="/Avrelle_agro_gst_certificate.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between rounded-lg border border-beige-200 bg-ivory-50 px-3.5 py-2.5 hover:border-gold-500 transition-colors"
+              >
+                <div>
+                  <span className="font-semibold text-forest-900 block">GST Certificate</span>
+                  <span className="font-mono text-[11px] text-ink-500">10AAQCA9895A1ZK</span>
+                </div>
+                <Download className="h-4 w-4 text-gold-700 shrink-0" />
+              </a>
+              <a
+                href="/CERTIFICATE_OF_INCORPORATION.PDF"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between rounded-lg border border-beige-200 bg-ivory-50 px-3.5 py-2.5 hover:border-gold-500 transition-colors"
+              >
+                <div>
+                  <span className="font-semibold text-forest-900 block">Incorporation (COI)</span>
+                  <span className="font-mono text-[11px] text-ink-500">U01100BR2018PTC038383</span>
+                </div>
+                <Download className="h-4 w-4 text-gold-700 shrink-0" />
+              </a>
+              <a
+                href="/MSME_CERTIFICATE.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between rounded-lg border border-beige-200 bg-ivory-50 px-3.5 py-2.5 hover:border-gold-500 transition-colors"
+              >
+                <div>
+                  <span className="font-semibold text-forest-900 block">MSME Certificate</span>
+                  <span className="font-mono text-[11px] text-ink-500">BR20A0032961</span>
+                </div>
+                <Download className="h-4 w-4 text-gold-700 shrink-0" />
+              </a>
+              <a
+                href="/Certificate_Of_Recognition.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between rounded-lg border border-beige-200 bg-ivory-50 px-3.5 py-2.5 hover:border-gold-500 transition-colors"
+              >
+                <div>
+                  <span className="font-semibold text-forest-900 block">DPIIT Recognition</span>
+                  <span className="font-mono text-[11px] text-ink-500">DIPP44906</span>
+                </div>
+                <Download className="h-4 w-4 text-gold-700 shrink-0" />
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 

@@ -110,8 +110,8 @@ export function defaultBusinessSettings(): BusinessSettings {
     phone: process.env.NEXT_PUBLIC_BUSINESS_PHONE ?? "+91 79797 82185",
     email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL ?? "averelleagro@gmail.com",
     whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "917979782185",
-    gstNumber: null,
-    showGst: false,
+    gstNumber: "10AAQCA9895A1ZK",
+    showGst: true,
   };
 }
 

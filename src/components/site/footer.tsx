@@ -85,9 +85,13 @@ export async function SiteFooter() {
               </a>
             </p>
           </address>
-          {business.showGst && business.gstNumber && (
-            <p className="mt-2 text-[11.5px] text-muted-grey font-mono">GSTIN: {business.gstNumber}</p>
-          )}
+          <div className="mt-2 space-y-0.5 text-[11.5px] text-muted-grey font-mono">
+            {business.showGst && business.gstNumber && (
+              <p>GSTIN: {business.gstNumber}</p>
+            )}
+            <p>CIN: U01100BR2018PTC038383</p>
+            <p>MSME: BR20A0032961 · DPIIT: DIPP44906</p>
+          </div>
 
           <div className="mt-5 border-t border-beige-200 pt-4">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-gold-700 mb-2.5">
