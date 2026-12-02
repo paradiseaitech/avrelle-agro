@@ -262,7 +262,19 @@ export default async function BulkSupplyPage() {
               </Link>
             </div>
 
-            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-[12px]">
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5 text-[12px]">
+              <a
+                href="/GI_Certificate.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between rounded-lg border border-gold-400/50 bg-gold-50/40 px-3.5 py-2.5 hover:border-gold-500 transition-colors"
+              >
+                <div>
+                  <span className="font-semibold text-forest-900 block">GI-696 Certificate</span>
+                  <span className="font-mono text-[11px] text-ink-500">AU/48155/GI/696/76</span>
+                </div>
+                <Download className="h-4 w-4 text-gold-700 shrink-0" />
+              </a>
               <a
                 href="/Avrelle_agro_gst_certificate.pdf"
                 target="_blank"

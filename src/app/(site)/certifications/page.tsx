@@ -77,6 +77,17 @@ const OFFICIAL_DOCUMENTS: OfficialDocument[] = [
     fileUrl: "/Certificate_Of_Recognition.pdf",
     fileName: "Avrelle-Agro-DPIIT-Certificate-of-Recognition.pdf",
   },
+  {
+    id: "gi",
+    title: "Mithila Makhana GI Certificate",
+    docType: "GI-696 Authorized User (Class 29)",
+    regLabel: "AU No. / Cert No.",
+    regNo: "AU/48155/GI/696/76 · Cert. 43250",
+    issuedBy: "Geographical Indications Registry, Chennai",
+    issueDate: "18 June 2025 (Sealed 25 March 2026)",
+    fileUrl: "/GI_Certificate.pdf",
+    fileName: "Avrelle-Agro-Mithila-Makhana-GI-Certificate.pdf",
+  },
 ];
 
 interface CertificationCard {
@@ -158,17 +169,17 @@ const CERTIFICATIONS: CertificationCard[] = [
   {
     category: "Geographical Indication (GI Heritage)",
     title: "Mithila Makhana GI-696 Authorized User",
-    authority: "Geographical Indications Registry, Controller General of Patents, Designs and Trade Marks",
+    authority: "Geographical Indications Registry, Chennai (Controller General of Patents, Designs & Trade Marks)",
     description:
-      "Officially recognized Authorized User of Mithila Makhana (GI-696), affirming regional authenticity and adherence to traditional cultivation practices in Bihar.",
-    status: "Authorized User Recognition",
-    regNo: "GI-696 · AU/48155/GI/696/76",
-    validity: "Statutory Origin Protection",
-    badge: "GI Heritage",
+      "Officially registered Authorized User of Mithila Makhana (GI-696, Class 29) under Section 17(3)(e) Certificate No. 43250, affirming regional authenticity and traditional Bihar origin.",
+    status: "Verified Authorized User (Effective 18/06/2025)",
+    regNo: "GI-696 · AU/48155/GI/696/76 (Cert. 43250)",
+    validity: "Sealed 25 March 2026 · Active Statutory Recognition",
+    badge: "Verified Document",
     verified: true,
     verificationLink: "https://ipindia.gov.in",
-    documentUrl: "/mithila-makhana-gi-recognition",
-    documentLabel: "View GI-696 Recognition",
+    documentUrl: "/GI_Certificate.pdf",
+    documentLabel: "GI Authorized User Certificate (PDF)",
   },
   {
     category: "Food Safety & Standards",
@@ -272,7 +283,7 @@ export default function CertificationsPage() {
             <span className="ornament-line mt-3.5 block mx-auto" aria-hidden="true" />
           </div>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {OFFICIAL_DOCUMENTS.map((doc) => (
               <div
                 key={doc.id}
@@ -451,7 +462,7 @@ export default function CertificationsPage() {
               Corporate Document Verification Policy
             </h4>
             <p className="mt-1.5 text-[13px] text-muted-grey leading-relaxed">
-              Verified statutory documents—including MCA Incorporation (CIN <span className="font-mono text-charcoal-900">U01100BR2018PTC038383</span>), GST Registration (<span className="font-mono text-charcoal-900">10AAQCA9895A1ZK</span>), MSME Certificate (<span className="font-mono text-charcoal-900">BR20A0032961</span>), and DPIIT Recognition (<span className="font-mono text-charcoal-900">DIPP44906</span>)—are published above for direct inspection. Additional export and food-safety audit certificates are furnished upon institutional buyer request.
+              Verified statutory documents—including Mithila Makhana GI-696 Authorized User (<span className="font-mono text-charcoal-900">AU/48155/GI/696/76 · Cert. 43250</span>), MCA Incorporation (<span className="font-mono text-charcoal-900">U01100BR2018PTC038383</span>), GST Registration (<span className="font-mono text-charcoal-900">10AAQCA9895A1ZK</span>), MSME Certificate (<span className="font-mono text-charcoal-900">BR20A0032961</span>), and DPIIT Recognition (<span className="font-mono text-charcoal-900">DIPP44906</span>)—are published above for direct inspection. Additional export and food-safety audit certificates are furnished upon institutional buyer request.
             </p>
           </div>
         </div>

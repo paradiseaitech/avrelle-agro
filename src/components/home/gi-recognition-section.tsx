@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { Award, ShieldCheck, ArrowRight } from "lucide-react";
+import { Award, ShieldCheck, ArrowRight, FileText } from "lucide-react";
 import type { GIRecognitionSettings } from "@/lib/site";
 
 export function GIRecognitionSection({ gi }: { gi?: GIRecognitionSettings }) {
   const certNumber = gi?.certNumber || "AU/48155/GI/696/76";
   const giNumber = gi?.giNumber || "GI-696";
+  const certificateFileUrl = gi?.certificateFileUrl || "/GI_Certificate.pdf";
 
   return (
     <section className="bg-ivory-50 py-16 sm:py-20 lg:py-24 border-b border-beige-200">
@@ -33,7 +34,10 @@ export function GIRecognitionSection({ gi }: { gi?: GIRecognitionSettings }) {
                   Mithila Makhana ({giNumber})
                 </p>
                 <p className="mt-0.5 font-mono text-[12px] font-semibold text-charcoal-700">
-                  Certificate: {certNumber}
+                  AU No.: {certNumber}
+                </p>
+                <p className="mt-0.5 font-mono text-[11px] text-muted-grey">
+                  Certificate No.: 43250 · Class 29
                 </p>
               </div>
             </div>
@@ -67,17 +71,26 @@ export function GIRecognitionSection({ gi }: { gi?: GIRecognitionSettings }) {
               </div>
 
               {/* CTAs */}
-              <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <div className="mt-7 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5">
+                <a
+                  href={certificateFileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-gold flex items-center justify-center gap-2 !py-3.5 !px-6 !text-[13px] shadow-sm hover:shadow"
+                >
+                  <FileText className="h-4 w-4" />
+                  <span>View Official GI Certificate (PDF)</span>
+                </a>
                 <Link
                   href="/mithila-makhana-gi-recognition"
-                  className="btn-gold flex items-center justify-center gap-2 !py-3.5 !px-7 !text-[13px] shadow-sm hover:shadow"
+                  className="btn-outline flex items-center justify-center gap-2 !py-3.5 !px-6 !text-[13px]"
                 >
-                  <ShieldCheck className="h-4 w-4" />
+                  <ShieldCheck className="h-4 w-4 text-gold-600" />
                   <span>Explore GI Recognition Details</span>
                 </Link>
                 <Link
                   href="/origin"
-                  className="btn-outline flex items-center justify-center gap-2 !py-3.5 !px-7 !text-[13px]"
+                  className="btn-outline flex items-center justify-center gap-2 !py-3.5 !px-6 !text-[13px]"
                 >
                   <span>Our Mithila Origin &rarr;</span>
                 </Link>

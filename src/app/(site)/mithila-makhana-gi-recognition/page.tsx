@@ -43,7 +43,7 @@ export default async function GIRecognitionPage() {
   const certNumber = giRecognition?.certNumber || "AU/48155/GI/696/76";
   const giNumber = giRecognition?.giNumber || "GI-696";
   const entityName = giRecognition?.authorizedUserName || "AVRELLE AGRO PRODUCTS PRIVATE LIMITED";
-  const certificateFileUrl = giRecognition?.certificateFileUrl;
+  const certificateFileUrl = giRecognition?.certificateFileUrl || "/GI_Certificate.pdf";
 
   return (
     <div className="bg-ivory-50 text-charcoal-900">
@@ -309,99 +309,90 @@ export default async function GIRecognitionPage() {
               </div>
             </div>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               <div className="rounded-xl bg-ivory-50 p-4 border border-beige-200">
                 <span className="block text-[10.5px] uppercase tracking-wider font-semibold text-muted-grey">
                   Authorized User Entity
                 </span>
-                <span className="mt-1 block font-serif text-[16px] font-bold text-charcoal-900">
+                <span className="mt-1 block font-serif text-[14.5px] font-bold text-charcoal-900">
                   {entityName}
                 </span>
               </div>
 
               <div className="rounded-xl bg-ivory-50 p-4 border border-beige-200">
                 <span className="block text-[10.5px] uppercase tracking-wider font-semibold text-muted-grey">
-                  GI Registration Reference
+                  GI Registration &amp; Class
                 </span>
-                <span className="mt-1 block font-mono font-bold text-charcoal-900">
-                  {giNumber} (Mithila Makhana)
+                <span className="mt-1 block font-mono text-[13.5px] font-bold text-charcoal-900">
+                  {giNumber} · Class 29
+                </span>
+              </div>
+
+              <div className="rounded-xl bg-ivory-50 p-4 border border-beige-200">
+                <span className="block text-[10.5px] uppercase tracking-wider font-semibold text-muted-grey">
+                  Certificate &amp; AU Number
+                </span>
+                <span className="mt-1 block font-mono text-[13px] font-bold text-charcoal-900">
+                  Cert. 43250 · {certNumber}
+                </span>
+              </div>
+
+              <div className="rounded-xl bg-ivory-50 p-4 border border-beige-200">
+                <span className="block text-[10.5px] uppercase tracking-wider font-semibold text-muted-grey">
+                  Registration &amp; Seal Date
+                </span>
+                <span className="mt-1 block font-mono text-[13px] font-bold text-charcoal-900">
+                  18.06.2025 · Sealed 25.03.2026
                 </span>
               </div>
             </div>
 
             {/* Certificate Document Display */}
-            <div className="mt-8 rounded-2xl border border-gold-500/30 bg-white p-6 text-center">
-              {certificateFileUrl ? (
-                <div className="space-y-4">
-                  <p className="text-[13px] font-medium text-charcoal-900">
-                    Official Certificate Document is on file:
+            <div className="mt-8 rounded-2xl border border-gold-500/30 bg-white p-5 sm:p-6 text-center">
+              <div className="space-y-5">
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-3 border-b border-beige-200 pb-4">
+                  <p className="text-[13px] font-semibold text-charcoal-900">
+                    Official Geographical Indications Registry Certificate (Part-B · Section 17(3)(e))
                   </p>
-                  {certificateFileUrl.toLowerCase().endsWith(".pdf") ? (
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                      <a
-                        href={certificateFileUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-outline btn-sm inline-flex items-center gap-2"
-                      >
-                        <ExternalLink className="h-4 w-4" />
-                        <span>Open Certificate PDF</span>
-                      </a>
-                      <a
-                        href={certificateFileUrl}
-                        download="Mithila_Makhana_GI_Certificate.pdf"
-                        className="btn-primary btn-sm inline-flex items-center gap-2"
-                      >
-                        <Download className="h-4 w-4" />
-                        <span>Download Certificate</span>
-                      </a>
-                    </div>
-                  ) : (
-                    <div className="space-y-3">
-                      <img
-                        src={certificateFileUrl}
-                        alt="Official Authorized User Certificate AU/48155/GI/696/76"
-                        className="mx-auto max-h-96 rounded-xl border border-beige-300 shadow-sm"
-                      />
-                      <a
-                        href={certificateFileUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-gold-700 hover:text-gold-600"
-                      >
-                        <ExternalLink className="h-3.5 w-3.5" />
-                        <span>View Full-Resolution Certificate</span>
-                      </a>
-                    </div>
-                  )}
+                  <div className="flex flex-wrap items-center justify-center gap-2.5">
+                    <a
+                      href={certificateFileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-outline btn-sm inline-flex items-center gap-1.5"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5" />
+                      <span>Open Full PDF</span>
+                    </a>
+                    <a
+                      href={certificateFileUrl}
+                      download="Avrelle-Agro-Mithila-Makhana-GI-Certificate.pdf"
+                      className="btn-gold btn-sm inline-flex items-center gap-1.5"
+                    >
+                      <Download className="h-3.5 w-3.5" />
+                      <span>Download GI Certificate</span>
+                    </a>
+                  </div>
                 </div>
-              ) : (
-                <div className="space-y-4">
-                  <div className="mx-auto flex justify-center">
-                    <img
-                      src="/gitag.jpeg"
-                      alt="Official Mithila Makhana GI Logo"
-                      width={80}
-                      height={86}
-                      className="h-20 w-auto object-contain"
+
+                {certificateFileUrl.toLowerCase().endsWith(".pdf") ? (
+                  <div className="overflow-hidden rounded-xl border border-beige-300 bg-ivory-50">
+                    <iframe
+                      src={`${certificateFileUrl}#view=FitH`}
+                      title="Official Mithila Makhana GI Authorized User Certificate"
+                      className="h-[520px] sm:h-[640px] w-full"
                     />
                   </div>
-                  <div>
-                    <h4 className="font-serif text-[17px] font-bold text-charcoal-900">
-                      Official Authorized User Record
-                    </h4>
-                    <p className="mt-1 text-[13px] text-muted-grey max-w-md mx-auto">
-                      Official Authorized User Certificate Reference <strong>{certNumber}</strong> is logged with the Geographical Indications Registry. Verification copies can be requested for institutional procurement.
-                    </p>
+                ) : (
+                  <div className="space-y-3">
+                    <img
+                      src={certificateFileUrl}
+                      alt="Official Authorized User Certificate AU/48155/GI/696/76"
+                      className="mx-auto max-h-96 rounded-xl border border-beige-300 shadow-sm"
+                    />
                   </div>
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-gold-700 hover:underline"
-                  >
-                    Request Certified Verification Copy for Institutional Procurement &rarr;
-                  </Link>
-                </div>
-              )}
+                )}
+              </div>
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3 text-[11.5px] text-muted-grey border-t border-beige-200 pt-4">

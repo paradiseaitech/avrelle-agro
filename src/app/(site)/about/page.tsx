@@ -261,8 +261,13 @@ export default async function AboutPage() {
             </p>
 
             {/* Verified Corporate & Statutory Registrations Strip */}
-            <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-left">
+            <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5 text-left">
               {[
+                {
+                  label: "Mithila Makhana GI-696",
+                  code: "AU/48155/GI/696/76",
+                  href: "/GI_Certificate.pdf",
+                },
                 {
                   label: "Certificate of Incorporation",
                   code: "CIN: U01100BR2018PTC038383",

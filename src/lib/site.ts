@@ -126,7 +126,7 @@ export const DEFAULT_GI_RECOGNITION: GIRecognitionSettings = {
   giNumber: "GI-696",
   certNumber: "AU/48155/GI/696/76",
   authorizedUserName: "AVRELLE AGRO PRODUCTS PRIVATE LIMITED",
-  certificateFileUrl: null,
+  certificateFileUrl: "/GI_Certificate.pdf",
   badgeVisible: true,
   heroAnnouncementEnabled: true,
   productDisplayEnabled: true,
